@@ -16172,7 +16172,7 @@
   "legacyPackages.x86_64-linux.beekeeper-studio": {
     "description": "Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and more",
     "pname": "beekeeper-studio",
-    "version": "6.3.0"
+    "version": "6.3.3"
   },
   "legacyPackages.x86_64-linux.beep": {
     "description": "Advanced PC speaker beeper",
@@ -19117,7 +19117,7 @@
   "legacyPackages.x86_64-linux.budget-tracker-tui": {
     "description": "Terminal User Interface (TUI) budget tracker",
     "pname": "budget-tracker-tui",
-    "version": "1.8.1"
+    "version": "1.8.2"
   },
   "legacyPackages.x86_64-linux.budgie-analogue-clock-applet": {
     "description": "Analogue Clock Applet for the Budgie desktop",
@@ -20707,7 +20707,7 @@
   "legacyPackages.x86_64-linux.cargo-binstall": {
     "description": "Tool for installing rust binaries as an alternative to building from source",
     "pname": "cargo-binstall",
-    "version": "1.28.0"
+    "version": "1.29.0"
   },
   "legacyPackages.x86_64-linux.cargo-binutils": {
     "description": "Cargo subcommands to invoke the LLVM tools shipped with the Rust toolchain",
@@ -22683,6 +22683,11 @@
     "description": "Open-source tool for auditing your software supply chain stack for security compliance based on a new CIS Software Supply Chain benchmark",
     "pname": "chain-bench",
     "version": "0.1.10"
+  },
+  "legacyPackages.x86_64-linux.chainctl": {
+    "description": "Command-line interface for the Chainguard platform",
+    "pname": "chainctl",
+    "version": "0.2.416"
   },
   "legacyPackages.x86_64-linux.chainsaw": {
     "description": "Rapidly Search and Hunt through Windows Forensic Artefacts",
@@ -28272,7 +28277,7 @@
   "legacyPackages.x86_64-linux.chroma": {
     "description": "General purpose syntax highlighter in pure Go",
     "pname": "chroma",
-    "version": "2.27.0"
+    "version": "3.0.0"
   },
   "legacyPackages.x86_64-linux.chromaprint": {
     "description": "AcoustID audio fingerprinting library",
@@ -29302,7 +29307,7 @@
   "legacyPackages.x86_64-linux.cliproxyapi": {
     "description": "Proxy that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces",
     "pname": "cliproxyapi",
-    "version": "8.1.4"
+    "version": "8.1.8"
   },
   "legacyPackages.x86_64-linux.clips": {
     "description": "Tool for Building Expert Systems",
@@ -35012,7 +35017,7 @@
   "legacyPackages.x86_64-linux.darkly": {
     "description": "Modern style for Qt applications (fork of Lightly)",
     "pname": "darkly",
-    "version": "0.5.44"
+    "version": "0.5.49"
   },
   "legacyPackages.x86_64-linux.darkman": {
     "description": "Framework for dark-mode and light-mode transitions on Linux desktop",
@@ -45692,7 +45697,7 @@
   "legacyPackages.x86_64-linux.fabric-ai": {
     "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular framework for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere",
     "pname": "fabric-ai",
-    "version": "1.4.576"
+    "version": "1.4.585"
   },
   "legacyPackages.x86_64-linux.fabric-installer": {
     "description": "Lightweight, experimental modding toolchain for Minecraft",
@@ -46022,7 +46027,7 @@
   "legacyPackages.x86_64-linux.fairywren": {
     "description": "FairyWren Icon Set",
     "pname": "fairywren",
-    "version": "0-unstable-2026-11-01"
+    "version": "0-unstable-2026-11-27"
   },
   "legacyPackages.x86_64-linux.faiss": {
     "description": "Library for efficient similarity search and clustering of dense vectors by Facebook Research",
@@ -46660,9 +46665,9 @@
     "version": "0.1.0-unstable-2024-05-23"
   },
   "legacyPackages.x86_64-linux.fcast-receiver": {
-    "description": "FCast Receiver, an open-source media streaming receiver",
+    "description": "Open-source media streaming receiver",
     "pname": "fcast-receiver",
-    "version": "2.2.1"
+    "version": "2.2.4"
   },
   "legacyPackages.x86_64-linux.fceux": {
     "description": "Nintendo Entertainment System (NES) Emulator",
@@ -58197,7 +58202,7 @@
   "legacyPackages.x86_64-linux.gnome-graphs": {
     "description": "Simple, yet powerful tool that allows you to plot and manipulate your data with ease",
     "pname": "gnome-graphs",
-    "version": "1.8.8"
+    "version": "2.0.7"
   },
   "legacyPackages.x86_64-linux.gnome-inform7": {
     "description": "Inform 7 for the Gnome platform",
@@ -66745,7 +66750,7 @@
     "version": "2.0.7"
   },
   "legacyPackages.x86_64-linux.go-migrate": {
-    "description": "Database migrations. CLI and Golang library",
+    "description": "CLI for database migrations",
     "pname": "go-migrate",
     "version": "4.20.1"
   },
@@ -69092,7 +69097,7 @@
   "legacyPackages.x86_64-linux.grafanaPlugins.grafana-googlesheets-datasource": {
     "description": "Integrate JSON data into Grafana",
     "pname": "grafana-googlesheets-datasource",
-    "version": "2.7.4"
+    "version": "2.7.5"
   },
   "legacyPackages.x86_64-linux.grafanaPlugins.grafana-lokiexplore-app": {
     "description": "Browse Loki logs without the need for writing complex queries",
@@ -170212,7 +170217,7 @@
   "legacyPackages.x86_64-linux.hayabusa-sec": {
     "description": "Sigma-based threat hunting and fast forensics timeline generator for Windows event logs",
     "pname": "hayabusa-sec",
-    "version": "4.4.0"
+    "version": "4.5.0"
   },
   "legacyPackages.x86_64-linux.hayagriva": {
     "description": "Work with references: Literature database management, storage, and citation formatting",
@@ -171007,7 +171012,7 @@
   "legacyPackages.x86_64-linux.hey-mail": {
     "description": "Desktop client for HEY email",
     "pname": "hey-mail",
-    "version": "1.3.9"
+    "version": "1.3.10"
   },
   "legacyPackages.x86_64-linux.heygpt": {
     "description": "Simple command-line interface for ChatGPT API",
@@ -172082,7 +172087,7 @@
   "legacyPackages.x86_64-linux.home-assistant-custom-components.spook": {
     "description": "Toolbox for Home Assistant",
     "pname": "python3.14-frenck-spook",
-    "version": "5.11.1"
+    "version": "5.12.0"
   },
   "legacyPackages.x86_64-linux.home-assistant-custom-components.sun2": {
     "description": "Home Assistant Sun2 sensor",
@@ -175242,7 +175247,7 @@
   "legacyPackages.x86_64-linux.hyprtoolkit": {
     "description": "A modern C++ Wayland-native GUI toolkit",
     "pname": "hyprtoolkit",
-    "version": "0.6.0"
+    "version": "0.7.0"
   },
   "legacyPackages.x86_64-linux.hyprutils": {
     "description": "Small C++ library for utilities used across the Hypr* ecosystem",
@@ -175872,7 +175877,7 @@
   "legacyPackages.x86_64-linux.icon-library": {
     "description": "Symbolic icons for your apps",
     "pname": "icon-library",
-    "version": "0.0.22"
+    "version": "0.0.23"
   },
   "legacyPackages.x86_64-linux.icon-slicer": {
     "description": "Utility for generating icon themes and libxcursor cursor themes",
@@ -176557,7 +176562,7 @@
   "legacyPackages.x86_64-linux.ifcopenshell": {
     "description": "Open source IFC library and geometry engine",
     "pname": "ifcopenshell",
-    "version": "0.9.0"
+    "version": "0.9.0post1"
   },
   "legacyPackages.x86_64-linux.ifdnfc": {
     "description": "PC/SC IFD Handler based on libnfc",
@@ -177872,7 +177877,7 @@
   "legacyPackages.x86_64-linux.inputplumber": {
     "description": "Open source input router and remapper daemon for Linux",
     "pname": "inputplumber",
-    "version": "0.84.0"
+    "version": "0.85.0"
   },
   "legacyPackages.x86_64-linux.inql": {
     "description": "Security testing tool for GraphQL",
@@ -185725,9 +185730,9 @@
     "version": "0.2"
   },
   "legacyPackages.x86_64-linux.keyguard": {
-    "description": "Alternative client for the Bitwarden platform, created to provide the best user experience possible",
+    "description": "Third-party client for the Bitwarden platform and KeePass databases",
     "pname": "keyguard",
-    "version": "2.3.4"
+    "version": "3.10.0"
   },
   "legacyPackages.x86_64-linux.keyleds": {
     "description": "Advanced RGB animation service for Logitech keyboards",
@@ -186022,7 +186027,7 @@
   "legacyPackages.x86_64-linux.kimai": {
     "description": "Web-based multi-user time-tracking application",
     "pname": "kimai",
-    "version": "2.72.0"
+    "version": "2.73.0"
   },
   "legacyPackages.x86_64-linux.kime": {
     "description": "Korean IME",
@@ -188432,7 +188437,7 @@
   "legacyPackages.x86_64-linux.labymod-launcher": {
     "description": "Minecraft modification that enhances gameplay with features like in-game TeamSpeak integration, custom animations, and additional settings",
     "pname": "labymod-launcher",
-    "version": "3.0.14"
+    "version": "3.2.2"
   },
   "legacyPackages.x86_64-linux.lact": {
     "description": "Linux GPU Configuration Tool for AMD and NVIDIA",
@@ -189608,6 +189613,11 @@
     "description": "Programming language agnostic view layer for creating desktop widgets and status bars",
     "pname": "lesbar",
     "version": "1.1.0"
+  },
+  "legacyPackages.x86_64-linux.leshade": {
+    "description": "ReShade manager for Linux",
+    "pname": "leshade",
+    "version": "2.5.0"
   },
   "legacyPackages.x86_64-linux.less": {
     "description": "More advanced file pager than 'more'",
@@ -196539,11 +196549,6 @@
     "pname": "libxml2",
     "version": "2.15.4"
   },
-  "legacyPackages.x86_64-linux.libxml2Python": {
-    "description": "",
-    "pname": "libxml2+py",
-    "version": "2.15.4"
-  },
   "legacyPackages.x86_64-linux.libxml2_13": {
     "description": "XML parsing library for C",
     "pname": "libxml2",
@@ -197148,6 +197153,11 @@
     "description": "Limine Bootloader",
     "pname": "limine",
     "version": "12.11.2"
+  },
+  "legacyPackages.x86_64-linux.limine-install-ng": {
+    "description": "NixOS bootloader installer for Limine",
+    "pname": "limine-install",
+    "version": "0.1.0"
   },
   "legacyPackages.x86_64-linux.limitcpu": {
     "description": "Tool to throttle the CPU usage of programs",
@@ -222577,7 +222587,7 @@
   "legacyPackages.x86_64-linux.mapnik": {
     "description": "Open source toolkit for developing mapping applications",
     "pname": "mapnik",
-    "version": "4.3.2"
+    "version": "4.4.0"
   },
   "legacyPackages.x86_64-linux.mapproxy": {
     "description": "Open source proxy for geospatial data",
@@ -225662,7 +225672,7 @@
   "legacyPackages.x86_64-linux.microsoft-edge": {
     "description": "Web browser from Microsoft",
     "pname": "microsoft-edge",
-    "version": "158.0.4370.33"
+    "version": "158.0.4370.45"
   },
   "legacyPackages.x86_64-linux.microsoft-gsl": {
     "description": "C++ Core Guideline support library",
@@ -229682,7 +229692,7 @@
   "legacyPackages.x86_64-linux.msedgedriver": {
     "description": "WebDriver implementation that controls an Edge browser running on the local machine",
     "pname": "msedgedriver",
-    "version": "158.0.4370.33"
+    "version": "158.0.4370.45"
   },
   "legacyPackages.x86_64-linux.msedit": {
     "description": "Simple editor for simple needs",
@@ -255297,7 +255307,7 @@
   "legacyPackages.x86_64-linux.opengist": {
     "description": "Self-hosted pastebin powered by Git",
     "pname": "opengist",
-    "version": "1.15.3"
+    "version": "1.16.0"
   },
   "legacyPackages.x86_64-linux.opengothic": {
     "description": "Open source re-implementation of Gothic 2: Night of the Raven",
@@ -256012,7 +256022,7 @@
   "legacyPackages.x86_64-linux.opensearch-dashboards": {
     "description": "Visualize logs and time-stamped data",
     "pname": "opensearch-dashboards",
-    "version": "3.9.0"
+    "version": "3.10.0"
   },
   "legacyPackages.x86_64-linux.openseeface": {
     "description": "Robust realtime face and facial landmark tracking on CPU with Unity integration",
@@ -285202,7 +285212,7 @@
   "legacyPackages.x86_64-linux.planify": {
     "description": "Task manager with Todoist support designed for GNU/Linux",
     "pname": "planify",
-    "version": "4.20.0"
+    "version": "4.21.0"
   },
   "legacyPackages.x86_64-linux.plank": {
     "description": "Elegant, simple, clean dock",
@@ -289724,6 +289734,11 @@
     "pname": "procps",
     "version": "4.0.7"
   },
+  "legacyPackages.x86_64-linux.procps-ng": {
+    "description": "Utilities that give information about processes using the /proc filesystem",
+    "pname": "procps",
+    "version": "4.0.7"
+  },
   "legacyPackages.x86_64-linux.procs": {
     "description": "Modern replacement for ps written in Rust",
     "pname": "procs",
@@ -290752,7 +290767,7 @@
   "legacyPackages.x86_64-linux.proton-ge-bin": {
     "description": "Compatibility tool for Steam Play based on Wine and additional components.  (This is intended for use in the `programs.steam.extraCompatPackages` option only.) ",
     "pname": "proton-ge-bin-GE-Proton11",
-    "version": "12"
+    "version": "14"
   },
   "legacyPackages.x86_64-linux.proton-pass": {
     "description": "Desktop application for Proton Pass",
@@ -290782,17 +290797,17 @@
   "legacyPackages.x86_64-linux.proton-wineland-bin": {
     "description": "Proton distribution with native Wayland support and fixes across Wine, DXVK, VKD3D-Proton and Mesa",
     "pname": "proton-wineland-bin",
-    "version": "11.0-20261124"
+    "version": "11.0-20261127"
   },
   "legacyPackages.x86_64-linux.proton-wineland-v3-bin": {
     "description": "Proton distribution with native Wayland support, built for x86-64-v3 processors",
     "pname": "proton-wineland-v3-bin",
-    "version": "11.0-20261124"
+    "version": "11.0-20261127"
   },
   "legacyPackages.x86_64-linux.proton-wineland-wow64-bin": {
     "description": "Proton distribution with native Wayland support, built with Wine's WoW64 mode",
     "pname": "proton-wineland-wow64-bin",
-    "version": "11.0-20261124"
+    "version": "11.0-20261127"
   },
   "legacyPackages.x86_64-linux.protonmail-bridge": {
     "description": "Use your ProtonMail account with your local e-mail client",
@@ -292847,7 +292862,7 @@
   "legacyPackages.x86_64-linux.python313Packages.aioengiebelgium": {
     "description": "Unofficial asynchronous Python library to interact with the ENGIE Belgium API",
     "pname": "python3.13-aioengiebelgium",
-    "version": "0.8.2"
+    "version": "0.14.0"
   },
   "legacyPackages.x86_64-linux.python313Packages.aioesphomeapi": {
     "description": "Python Client for ESPHome native API",
@@ -293577,7 +293592,7 @@
   "legacyPackages.x86_64-linux.python313Packages.aiostream": {
     "description": "Generator-based operators for asynchronous iteration",
     "pname": "python3.13-aiostream",
-    "version": "0.8.1"
+    "version": "0.8.2"
   },
   "legacyPackages.x86_64-linux.python313Packages.aiostreammagic": {
     "description": "Module for interfacing with Cambridge Audio/Stream Magic compatible streamers",
@@ -309324,6 +309339,11 @@
     "pname": "python3.13-gin-config",
     "version": "0.5.0"
   },
+  "legacyPackages.x86_64-linux.python313Packages.gio-pyio": {
+    "description": "Python like IO for gio",
+    "pname": "python3.13-gio-pyio",
+    "version": "0.0.6"
+  },
   "legacyPackages.x86_64-linux.python313Packages.gios": {
     "description": "Python client for getting air quality data from GIOS",
     "pname": "python3.13-gios",
@@ -313132,7 +313152,7 @@
   "legacyPackages.x86_64-linux.python313Packages.ifcopenshell": {
     "description": "Open source IFC library and geometry engine",
     "pname": "python3.13-ifcopenshell",
-    "version": "0.9.0"
+    "version": "0.9.0post1"
   },
   "legacyPackages.x86_64-linux.python313Packages.iglo": {
     "description": "Library to control iGlo based RGB lights",
@@ -315847,7 +315867,7 @@
   "legacyPackages.x86_64-linux.python313Packages.langgraph": {
     "description": "Build resilient language agents as graphs",
     "pname": "python3.13-langgraph",
-    "version": "1.2.22"
+    "version": "1.2.24"
   },
   "legacyPackages.x86_64-linux.python313Packages.langgraph-checkpoint": {
     "description": "Library with base interfaces for LangGraph checkpoint savers",
@@ -338252,7 +338272,7 @@
   "legacyPackages.x86_64-linux.python313Packages.rstr": {
     "description": "Python library to generate random strings",
     "pname": "python3.13-rstr",
-    "version": "3.2.2"
+    "version": "4.0.0"
   },
   "legacyPackages.x86_64-linux.python313Packages.rtb-data": {
     "description": "Data files for the Robotics Toolbox for Python",
@@ -352967,7 +352987,7 @@
   "legacyPackages.x86_64-linux.python314Packages.aioengiebelgium": {
     "description": "Unofficial asynchronous Python library to interact with the ENGIE Belgium API",
     "pname": "python3.14-aioengiebelgium",
-    "version": "0.8.2"
+    "version": "0.14.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.aioesphomeapi": {
     "description": "Python Client for ESPHome native API",
@@ -353697,7 +353717,7 @@
   "legacyPackages.x86_64-linux.python314Packages.aiostream": {
     "description": "Generator-based operators for asynchronous iteration",
     "pname": "python3.14-aiostream",
-    "version": "0.8.1"
+    "version": "0.8.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.aiostreammagic": {
     "description": "Module for interfacing with Cambridge Audio/Stream Magic compatible streamers",
@@ -369439,6 +369459,11 @@
     "pname": "python3.14-gin-config",
     "version": "0.5.0"
   },
+  "legacyPackages.x86_64-linux.python314Packages.gio-pyio": {
+    "description": "Python like IO for gio",
+    "pname": "python3.14-gio-pyio",
+    "version": "0.0.6"
+  },
   "legacyPackages.x86_64-linux.python314Packages.gios": {
     "description": "Python client for getting air quality data from GIOS",
     "pname": "python3.14-gios",
@@ -373247,7 +373272,7 @@
   "legacyPackages.x86_64-linux.python314Packages.ifcopenshell": {
     "description": "Open source IFC library and geometry engine",
     "pname": "python3.14-ifcopenshell",
-    "version": "0.9.0"
+    "version": "0.9.0post1"
   },
   "legacyPackages.x86_64-linux.python314Packages.iglo": {
     "description": "Library to control iGlo based RGB lights",
@@ -375962,7 +375987,7 @@
   "legacyPackages.x86_64-linux.python314Packages.langgraph": {
     "description": "Build resilient language agents as graphs",
     "pname": "python3.14-langgraph",
-    "version": "1.2.22"
+    "version": "1.2.24"
   },
   "legacyPackages.x86_64-linux.python314Packages.langgraph-checkpoint": {
     "description": "Library with base interfaces for LangGraph checkpoint savers",
@@ -398367,7 +398392,7 @@
   "legacyPackages.x86_64-linux.python314Packages.rstr": {
     "description": "Python library to generate random strings",
     "pname": "python3.14-rstr",
-    "version": "3.2.2"
+    "version": "4.0.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.rtb-data": {
     "description": "Data files for the Robotics Toolbox for Python",
@@ -414867,7 +414892,7 @@
   "legacyPackages.x86_64-linux.radar": {
     "description": "Local-first Kubernetes visibility: topology, event timeline, and service traffic",
     "pname": "radar",
-    "version": "1.20.2"
+    "version": "1.21.0"
   },
   "legacyPackages.x86_64-linux.radare2": {
     "description": "UNIX-like reverse engineering framework and command-line toolset",
@@ -415227,7 +415252,7 @@
   "legacyPackages.x86_64-linux.rapidfuzz-cpp": {
     "description": "Rapid fuzzy string matching in C++ using the Levenshtein Distance",
     "pname": "rapidfuzz-cpp",
-    "version": "3.3.4"
+    "version": "3.3.5"
   },
   "legacyPackages.x86_64-linux.rapidgzip": {
     "description": "Python library for parallel decompression and seeking within compressed gzip files",
@@ -415928,6 +415953,11 @@
     "description": "DBus service for configuring Kerberos and other online identities",
     "pname": "realmd",
     "version": "0.17.1"
+  },
+  "legacyPackages.x86_64-linux.realrtcw": {
+    "description": "RealRTCW mod based on ioRTCW engine",
+    "pname": "realrtcw",
+    "version": "5.44c"
   },
   "legacyPackages.x86_64-linux.realvnc-vnc-viewer": {
     "description": "VNC remote desktop client software by RealVNC",
@@ -418217,7 +418247,7 @@
   "legacyPackages.x86_64-linux.rocmPackages.aotriton": {
     "description": "ROCm Ahead of Time (AOT) Triton Math Library",
     "pname": "aotriton",
-    "version": "0.12b"
+    "version": "0.13b"
   },
   "legacyPackages.x86_64-linux.rocmPackages.aqlprofile": {
     "description": "AQLPROFILE library for AMD HSA runtime API extension support",
@@ -427607,7 +427637,7 @@
   "legacyPackages.x86_64-linux.safe-chain": {
     "description": "Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Free to use, no tokens required.",
     "pname": "safe-chain",
-    "version": "1.5.25"
+    "version": "1.5.30"
   },
   "legacyPackages.x86_64-linux.safe-rm": {
     "description": "Tool intended to prevent the accidental deletion of important files",
@@ -458839,6 +458869,11 @@
     "pname": "sstp-client",
     "version": "1.0.20"
   },
+  "legacyPackages.x86_64-linux.ssuika": {
+    "description": "Free Suika game alternative",
+    "pname": "ssuika",
+    "version": "0-unstable-2026-06-30"
+  },
   "legacyPackages.x86_64-linux.ssw": {
     "description": "GNU Spread Sheet Widget",
     "pname": "ssw",
@@ -463617,7 +463652,7 @@
   "legacyPackages.x86_64-linux.teams-for-linux": {
     "description": "Unofficial Microsoft Teams client for Linux",
     "pname": "teams-for-linux",
-    "version": "2.32.1"
+    "version": "2.33.1"
   },
   "legacyPackages.x86_64-linux.teamspeak6-client": {
     "description": "TeamSpeak voice communication tool (beta version)",
@@ -465167,7 +465202,7 @@
   "legacyPackages.x86_64-linux.terraform-providers.ucloud_ucloud": {
     "description": "",
     "pname": "terraform-provider-ucloud",
-    "version": "1.50.0"
+    "version": "1.51.0"
   },
   "legacyPackages.x86_64-linux.terraform-providers.vancluever_acme": {
     "description": "",
@@ -477267,7 +477302,7 @@
   "legacyPackages.x86_64-linux.tether": {
     "description": "Linux + iPhone Continuity / iMessage / SMS",
     "pname": "tether",
-    "version": "0.3.6"
+    "version": "0.3.7"
   },
   "legacyPackages.x86_64-linux.tetragon": {
     "description": "Real-time, eBPF-based Security Observability and Runtime Enforcement tool",
@@ -503762,7 +503797,7 @@
   "legacyPackages.x86_64-linux.tork": {
     "description": "Terminal torrent search and download client",
     "pname": "tork",
-    "version": "0.5.0"
+    "version": "0.5.1"
   },
   "legacyPackages.x86_64-linux.torque": {
     "description": "Resource management system for submitting and controlling jobs on supercomputers, clusters, and grids",
@@ -507197,7 +507232,7 @@
   "legacyPackages.x86_64-linux.tutanota-desktop": {
     "description": "Tuta official desktop client",
     "pname": "tutanota-desktop",
-    "version": "361.261006.0"
+    "version": "371.261123.0"
   },
   "legacyPackages.x86_64-linux.tux-manager": {
     "description": "Linux system monitor inspired by Windows Task Manager",
@@ -544042,7 +544077,7 @@
   "legacyPackages.x86_64-linux.victorialogs": {
     "description": "User friendly log database from VictoriaMetrics",
     "pname": "VictoriaLogs",
-    "version": "1.54.0"
+    "version": "1.55.0"
   },
   "legacyPackages.x86_64-linux.victoriametrics": {
     "description": "Fast, cost-effective and scalable time series database, long-term remote storage for Prometheus",
@@ -556957,7 +556992,7 @@
   "legacyPackages.x86_64-linux.vlagent": {
     "description": "User friendly log database from VictoriaMetrics",
     "pname": "VictoriaLogs",
-    "version": "1.54.0"
+    "version": "1.55.0"
   },
   "legacyPackages.x86_64-linux.vlan": {
     "description": "User mode programs to enable VLANs on Ethernet devices",
@@ -564972,7 +565007,7 @@
   "legacyPackages.x86_64-linux.xemu": {
     "description": "Original Xbox emulator",
     "pname": "xemu",
-    "version": "0.8.136"
+    "version": "0.8.139"
   },
   "legacyPackages.x86_64-linux.xen": {
     "description": "Type-1 hypervisor intended for embedded and hyperscale use cases",
@@ -569343,11 +569378,6 @@
     "description": "D-Bus XML interface Rust code generator",
     "pname": "zbus_xmlgen",
     "version": "5.4.1"
-  },
-  "legacyPackages.x86_64-linux.zcash": {
-    "description": "Peer-to-peer, anonymous electronic cash system",
-    "pname": "zcash",
-    "version": "5.4.2"
   },
   "legacyPackages.x86_64-linux.zcfan": {
     "description": "Zero-configuration fan daemon for ThinkPads",
