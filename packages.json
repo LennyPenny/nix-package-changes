@@ -1617,7 +1617,7 @@
   "legacyPackages.x86_64-linux.age-plugin-fido2prf": {
     "description": "Age plugin to encrypt files with FIDO2 tokens in a way compatible to typage",
     "pname": "age-plugin-fido2prf",
-    "version": "0.3.1"
+    "version": "0.4.0"
   },
   "legacyPackages.x86_64-linux.age-plugin-keystore": {
     "description": "Age plugin that stores X25519 or PQ Hybrid private keys in Linux Keyrings using the Secret Service D-Bus API",
@@ -1747,7 +1747,7 @@
   "legacyPackages.x86_64-linux.agru": {
     "description": "Faster ansible-galaxy substitute",
     "pname": "agru",
-    "version": "0.1.19"
+    "version": "0.4.0"
   },
   "legacyPackages.x86_64-linux.aha": {
     "description": "ANSI HTML Adapter",
@@ -4602,7 +4602,7 @@
   "legacyPackages.x86_64-linux.ameba-ls": {
     "description": "Crystal language server powered by Ameba linter",
     "pname": "ameba-ls",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "legacyPackages.x86_64-linux.ament-cmake-core-jazzy": {
     "description": "Core of the ament buildsystem in CMake",
@@ -8762,7 +8762,7 @@
   "legacyPackages.x86_64-linux.antigravity-hub": {
     "description": "Desktop environment for managing multiple autonomous agents across independent projects",
     "pname": "antigravity-hub",
-    "version": "2.38.0"
+    "version": "2.41.3"
   },
   "legacyPackages.x86_64-linux.antigravity-ide": {
     "description": "Agentic development platform, evolving the IDE into the agent-first era",
@@ -8797,7 +8797,7 @@
   "legacyPackages.x86_64-linux.antiword": {
     "description": "Convert MS Word documents to plain text or PostScript",
     "pname": "antiword",
-    "version": "0.37-unstable-2026-06-03"
+    "version": "0.38.2"
   },
   "legacyPackages.x86_64-linux.antlr": {
     "description": "Powerful parser generator",
@@ -9387,7 +9387,7 @@
   "legacyPackages.x86_64-linux.apidog": {
     "description": "All-in-one API design, test, mock and documentation platform",
     "pname": "apidog",
-    "version": "2.8.56"
+    "version": "2.8.58"
   },
   "legacyPackages.x86_64-linux.apify-cli": {
     "description": "Command-line interface for the Apify platform",
@@ -10621,7 +10621,7 @@
   },
   "legacyPackages.x86_64-linux.asahi-fwextract": {
     "description": "Asahi firmware extraction script",
-    "pname": "asahi-fwextract",
+    "pname": "asahi_firmware",
     "version": "0.8.0"
   },
   "legacyPackages.x86_64-linux.asahi-nvram": {
@@ -11727,7 +11727,7 @@
   "legacyPackages.x86_64-linux.atmos": {
     "description": "Universal Tool for DevOps and Cloud Automation (works with terraform, helm, helmfile, etc)",
     "pname": "atmos",
-    "version": "1.235.1"
+    "version": "1.236.0"
   },
   "legacyPackages.x86_64-linux.atomgit-cli": {
     "description": "Command-line interface for AtomGit",
@@ -11777,7 +11777,7 @@
   "legacyPackages.x86_64-linux.atril": {
     "description": "Simple multi-page document viewer for the MATE desktop",
     "pname": "atril",
-    "version": "1.28.8"
+    "version": "1.28.10"
   },
   "legacyPackages.x86_64-linux.ats-acc": {
     "description": "Pretty-print error messages of the ATS Compiler",
@@ -12429,6 +12429,11 @@
     "pname": "avbroot",
     "version": "3.41.0"
   },
+  "legacyPackages.x86_64-linux.avcpp": {
+    "description": "C++ wrapper for FFmpeg",
+    "pname": "avcpp",
+    "version": "3.2.1"
+  },
   "legacyPackages.x86_64-linux.avd-fw": {
     "description": "Firmware for the Apple Video Decoder, found on M-Series Apple Silicon Devices",
     "pname": "avd-fw",
@@ -12452,7 +12457,7 @@
   "legacyPackages.x86_64-linux.aver": {
     "description": "Programming language for auditable AI-written code",
     "pname": "aver",
-    "version": "0.39.0"
+    "version": "0.40.0"
   },
   "legacyPackages.x86_64-linux.avfs": {
     "description": "Virtual filesystem that allows browsing of compressed files",
@@ -12927,7 +12932,7 @@
   "legacyPackages.x86_64-linux.az-pim-cli": {
     "description": "List and activate Azure Entra ID Privileged Identity Management roles from the CLI",
     "pname": "az-pim-cli",
-    "version": "1.16.0"
+    "version": "1.18.0"
   },
   "legacyPackages.x86_64-linux.azahar": {
     "description": "Open-source 3DS emulator project based on Citra",
@@ -16777,7 +16782,7 @@
   "legacyPackages.x86_64-linux.biglybt": {
     "description": "BitTorrent client based on the Azureus that supports I2P darknet for privacy",
     "pname": "biglybt",
-    "version": "4.1.0.0"
+    "version": "4.2.0.0"
   },
   "legacyPackages.x86_64-linux.bign-handheld-thumbnailer": {
     "description": "Thumbnailer for Nintendo handheld game consoles (DS and 3DS) roms and homebrew",
@@ -16817,7 +16822,7 @@
   "legacyPackages.x86_64-linux.bilibili-tui": {
     "description": "Terminal user interface (TUI) client for Bilibili",
     "pname": "bilibili-tui",
-    "version": "1.1.1"
+    "version": "1.1.2"
   },
   "legacyPackages.x86_64-linux.bililiverecorder": {
     "description": "Convenient free open source bilibili live recording tool",
@@ -16840,9 +16845,9 @@
     "version": "5.4"
   },
   "legacyPackages.x86_64-linux.binary-object-scanner": {
-    "description": "C# protection, packer, and archive scanning library. Provides ProtectionScan and ExtractionTool",
-    "pname": "BinaryObjectScanner",
-    "version": "3.3.4"
+    "description": "Copy protection, packer, and archive scanner",
+    "pname": "binary-object-scanner",
+    "version": "3.10.1"
   },
   "legacyPackages.x86_64-linux.binaryen": {
     "description": "Compiler infrastructure and toolchain library for WebAssembly, in C++",
@@ -17257,7 +17262,7 @@
   "legacyPackages.x86_64-linux.bitwig-studio-beta": {
     "description": "Digital audio workstation",
     "pname": "bitwig-studio-beta",
-    "version": "6.2-beta1"
+    "version": "6.2-beta3"
   },
   "legacyPackages.x86_64-linux.bitwig-studio3": {
     "description": "Digital audio workstation",
@@ -18612,12 +18617,12 @@
   "legacyPackages.x86_64-linux.brave": {
     "description": "Privacy-oriented browser for Desktop and Laptop computers",
     "pname": "brave",
-    "version": "1.101.67"
+    "version": "1.101.68"
   },
   "legacyPackages.x86_64-linux.brave-origin": {
     "description": "Privacy-oriented browser for Desktop and Laptop computers (Origin variant)",
     "pname": "brave-origin",
-    "version": "1.101.67"
+    "version": "1.101.68"
   },
   "legacyPackages.x86_64-linux.brave-search-cli": {
     "description": "CLI for the Brave Search API with support for web, news, images, and AI answer endpoints",
@@ -19812,7 +19817,7 @@
   "legacyPackages.x86_64-linux.but": {
     "description": "GitButler CLI for virtual branches and stacked diffs",
     "pname": "but",
-    "version": "0.22.3"
+    "version": "0.23.7"
   },
   "legacyPackages.x86_64-linux.butane": {
     "description": "Translates human-readable Butane configs into machine-readable Ignition configs",
@@ -21117,7 +21122,7 @@
   "legacyPackages.x86_64-linux.cargo-leptos": {
     "description": "Build tool for the Leptos web framework",
     "pname": "cargo-leptos",
-    "version": "0.3.11"
+    "version": "0.3.14"
   },
   "legacyPackages.x86_64-linux.cargo-license": {
     "description": "Cargo subcommand to see license of dependencies",
@@ -21127,7 +21132,7 @@
   "legacyPackages.x86_64-linux.cargo-limit": {
     "description": "Cargo subcommand \"limit\": reduces the noise of compiler messages",
     "pname": "cargo-limit",
-    "version": "0.0.13"
+    "version": "0.0.14"
   },
   "legacyPackages.x86_64-linux.cargo-llvm-cov": {
     "description": "Cargo subcommand to easily use LLVM source-based code coverage",
@@ -21383,11 +21388,6 @@
     "description": "Gather author, contributor and publisher data on crates in your dependency graph",
     "pname": "cargo-supply-chain",
     "version": "0.3.4"
-  },
-  "legacyPackages.x86_64-linux.cargo-sweep": {
-    "description": "Cargo subcommand for cleaning up unused build files generated by Cargo",
-    "pname": "cargo-sweep",
-    "version": "0.8.0"
   },
   "legacyPackages.x86_64-linux.cargo-swift": {
     "description": "Cargo plugin to easily build Swift packages from Rust code",
@@ -22112,7 +22112,7 @@
   "legacyPackages.x86_64-linux.ccls": {
     "description": "C/c++ language server powered by clang",
     "pname": "ccls",
-    "version": "0.20250815.1"
+    "version": "0.20261004"
   },
   "legacyPackages.x86_64-linux.ccmeter": {
     "description": "TUI dashboard for tracking Claude Code usage and costs",
@@ -22397,7 +22397,7 @@
   "legacyPackages.x86_64-linux.cell": {
     "description": "Fast terminal spreadsheet editor with Vim keybindings",
     "pname": "cell",
-    "version": "0.5.3"
+    "version": "0.6.0"
   },
   "legacyPackages.x86_64-linux.celluloid": {
     "description": "Simple GTK frontend for the mpv video player",
@@ -23182,7 +23182,7 @@
   "legacyPackages.x86_64-linux.cherry-studio": {
     "description": "Desktop client that supports for multiple LLM providers",
     "pname": "cherry-studio",
-    "version": "2.2.8"
+    "version": "2.2.9"
   },
   "legacyPackages.x86_64-linux.cherrybomb": {
     "description": "CLI tool that helps you avoid undefined user behavior by validating your API specifications",
@@ -28797,12 +28797,12 @@
   "legacyPackages.x86_64-linux.cisco-packet-tracer_9": {
     "description": "Network simulation tool from Cisco",
     "pname": "cisco-packet-tracer",
-    "version": "9.0.1"
+    "version": "9.2.0"
   },
   "legacyPackages.x86_64-linux.ciscoPacketTracer9": {
     "description": "Network simulation tool from Cisco",
     "pname": "cisco-packet-tracer",
-    "version": "9.0.1"
+    "version": "9.2.0"
   },
   "legacyPackages.x86_64-linux.cista": {
     "description": "Simple, high-performance, zero-copy C++ serialization & reflection library",
@@ -29107,7 +29107,7 @@
   "legacyPackages.x86_64-linux.claude-code": {
     "description": "Agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster",
     "pname": "claude-code",
-    "version": "2.1.357"
+    "version": "2.1.358"
   },
   "legacyPackages.x86_64-linux.claude-code-acp": {
     "description": "ACP-compatible coding agent powered by the Claude Agent SDK",
@@ -29117,7 +29117,7 @@
   "legacyPackages.x86_64-linux.claude-code-bin": {
     "description": "Agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster",
     "pname": "claude-code",
-    "version": "2.1.357"
+    "version": "2.1.358"
   },
   "legacyPackages.x86_64-linux.claude-code-router": {
     "description": "Tool to route Claude Code requests to different models and customize any request",
@@ -29337,7 +29337,7 @@
   "legacyPackages.x86_64-linux.clickhouse-lts": {
     "description": "Column-oriented database management system",
     "pname": "clickhouse",
-    "version": "26.8.64.6-lts"
+    "version": "26.8.76.5-lts"
   },
   "legacyPackages.x86_64-linux.clickup": {
     "description": "All in one project management solution",
@@ -29707,7 +29707,7 @@
   "legacyPackages.x86_64-linux.cloudflare-speed-cli": {
     "description": "CLI for internet speed test via cloudflare",
     "pname": "cloudflare-speed-cli",
-    "version": "1.0.12"
+    "version": "1.0.13"
   },
   "legacyPackages.x86_64-linux.cloudflare-utils": {
     "description": "Helpful Cloudflare utility program",
@@ -30612,7 +30612,7 @@
   "legacyPackages.x86_64-linux.codexbar": {
     "description": "Show usage stats for AI coding-provider limits",
     "pname": "codexbar",
-    "version": "0.87.0"
+    "version": "0.88.2"
   },
   "legacyPackages.x86_64-linux.codipack": {
     "description": "Fast gradient evaluation in C++ based on Expression Templates",
@@ -31308,6 +31308,11 @@
     "description": "Run commands concurrently",
     "pname": "concurrently",
     "version": "9.2.1"
+  },
+  "legacyPackages.x86_64-linux.concurrentqueue": {
+    "description": "Fast multi-producer, multi-consumer lock-free concurrent queue for C++11",
+    "pname": "concurrentqueue",
+    "version": "1.0.5"
   },
   "legacyPackages.x86_64-linux.conda": {
     "description": "Package manager for Python",
@@ -32342,7 +32347,7 @@
   "legacyPackages.x86_64-linux.cosmic-reader": {
     "description": "PDF reader for the COSMIC Desktop Environment",
     "pname": "cosmic-reader",
-    "version": "0-unstable-2026-11-24"
+    "version": "0-unstable-2026-12-22"
   },
   "legacyPackages.x86_64-linux.cosmic-screenshot": {
     "description": "Screenshot tool for the COSMIC Desktop Environment",
@@ -34612,7 +34617,7 @@
   "legacyPackages.x86_64-linux.cursor-cli": {
     "description": "Cursor CLI",
     "pname": "cursor-cli",
-    "version": "0-unstable-2026-11-22"
+    "version": "0-unstable-2026-12-15"
   },
   "legacyPackages.x86_64-linux.cursor-clip": {
     "description": "Cursor Clip - GTK4 Clipboard Manager with dynamic positioning. Features a Windows 11–style clipboard history, adapted to native GNOME design",
@@ -34964,6 +34969,11 @@
     "pname": "cyrus-sasl",
     "version": "2.1.28"
   },
+  "legacyPackages.x86_64-linux.cyst": {
+    "description": "systemd TUI and CLI",
+    "pname": "cyst",
+    "version": "0.2.3"
+  },
   "legacyPackages.x86_64-linux.cytoscape": {
     "description": "General platform for complex network analysis and visualization",
     "pname": "cytoscape",
@@ -35297,7 +35307,7 @@
   "legacyPackages.x86_64-linux.dartsim": {
     "description": "DART: Dynamic Animation and Robotics Toolkit",
     "pname": "dartsim",
-    "version": "6.20.4"
+    "version": "6.20.6"
   },
   "legacyPackages.x86_64-linux.darwin.AvailabilityVersions": {
     "description": "Generates Darwin Availability headers",
@@ -36587,7 +36597,7 @@
   "legacyPackages.x86_64-linux.ddgr": {
     "description": "Search DuckDuckGo from the terminal",
     "pname": "ddgr",
-    "version": "2.2"
+    "version": "2.3"
   },
   "legacyPackages.x86_64-linux.ddh": {
     "description": "Fast duplicate file finder",
@@ -37887,7 +37897,7 @@
   "legacyPackages.x86_64-linux.diesel-cli": {
     "description": "Database tool for working with Rust projects that use Diesel",
     "pname": "diesel-cli",
-    "version": "2.3.14"
+    "version": "2.4.1"
   },
   "legacyPackages.x86_64-linux.diesel-cli-ext": {
     "description": "Provides different tools for projects using the diesel_cli",
@@ -38102,7 +38112,7 @@
   "legacyPackages.x86_64-linux.dioxus-cli": {
     "description": "CLI for building fullstack web, desktop, and mobile apps with a single codebase.",
     "pname": "dioxus-cli",
-    "version": "0.7.10"
+    "version": "0.7.12"
   },
   "legacyPackages.x86_64-linux.dipc": {
     "description": "Convert your favorite images and wallpapers with your favorite color palettes/themes",
@@ -38857,7 +38867,7 @@
   "legacyPackages.x86_64-linux.dnscrypt-proxy": {
     "description": "Tool that provides secure DNS resolution",
     "pname": "dnscrypt-proxy",
-    "version": "2.1.20"
+    "version": "2.1.22"
   },
   "legacyPackages.x86_64-linux.dnsdbq": {
     "description": "C99 program that accesses passive DNS database systems",
@@ -40717,7 +40727,7 @@
   "legacyPackages.x86_64-linux.doublecmd": {
     "description": "Two-panel graphical file manager written in Pascal",
     "pname": "doublecmd",
-    "version": "1.2.11"
+    "version": "1.2.12"
   },
   "legacyPackages.x86_64-linux.doujinshi-dl": {
     "description": "CLI tool for downloading doujinshi from adult site(s)",
@@ -40907,7 +40917,7 @@
   "legacyPackages.x86_64-linux.dps8m": {
     "description": "GE / Honeywell / Bull DPS-8/M mainframe simulator",
     "pname": "dps8m",
-    "version": "3.1.0"
+    "version": "3.2.0"
   },
   "legacyPackages.x86_64-linux.dpt-rp1-py": {
     "description": "Python script to manage Sony DPT-RP1 without Digital Paper App",
@@ -43187,7 +43197,7 @@
   "legacyPackages.x86_64-linux.ejsonkms": {
     "description": "Integrates EJSON with AWS KMS",
     "pname": "ejsonkms",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "legacyPackages.x86_64-linux.ekam": {
     "description": "Build system (\"make\" in reverse)",
@@ -44312,7 +44322,7 @@
   "legacyPackages.x86_64-linux.enlightenment.evisum": {
     "description": "System and process monitor written with EFL",
     "pname": "evisum",
-    "version": "2.0.21"
+    "version": "2.0.22"
   },
   "legacyPackages.x86_64-linux.enlightenment.rage": {
     "description": "Video and audio player along the lines of mplayer",
@@ -46677,7 +46687,7 @@
   "legacyPackages.x86_64-linux.faugus-launcher": {
     "description": "Simple and lightweight app for running Windows games using UMU-Launcher",
     "pname": "faugus-launcher",
-    "version": "2.7.0"
+    "version": "2.7.2"
   },
   "legacyPackages.x86_64-linux.faust": {
     "description": "Functional programming language for realtime audio signal processing",
@@ -48802,7 +48812,7 @@
   "legacyPackages.x86_64-linux.flare-signal": {
     "description": "Unofficial Signal GTK client",
     "pname": "flare",
-    "version": "0.23.0"
+    "version": "0.23.3"
   },
   "legacyPackages.x86_64-linux.flarectl": {
     "description": "CLI application for interacting with a Cloudflare account",
@@ -49052,7 +49062,7 @@
   "legacyPackages.x86_64-linux.flexget": {
     "description": "Multipurpose automation tool for all of your media",
     "pname": "flexget",
-    "version": "3.22.17"
+    "version": "3.22.23"
   },
   "legacyPackages.x86_64-linux.flexibee": {
     "description": "Client for an accounting economic system",
@@ -49542,7 +49552,7 @@
   "legacyPackages.x86_64-linux.fluxer-bin": {
     "description": "Free and open source instant messaging and VoIP chat app (stable channel)",
     "pname": "fluxer-bin",
-    "version": "2026.1213.22759"
+    "version": "2026.1221.210856"
   },
   "legacyPackages.x86_64-linux.fluxer-canary-bin": {
     "description": "Free and open source instant messaging and VoIP chat app (canary channel)",
@@ -49712,7 +49722,7 @@
   "legacyPackages.x86_64-linux.fnox": {
     "description": "Flexible secret management tool supporting multiple providers and encryption methods",
     "pname": "fnox",
-    "version": "1.42.1"
+    "version": "1.51.0"
   },
   "legacyPackages.x86_64-linux.focus": {
     "description": "Focus window, workspace or monitor by direction or cycle through them",
@@ -50035,12 +50045,12 @@
     "version": "20241013"
   },
   "legacyPackages.x86_64-linux.font-smc-manjari": {
-    "description": "This is a multipurpose font suitable for body and titles. This font is available in regular, bold, thin style variants. The glyph shapes follow a spiral theme, true to the beautiful curves of Malayalam. The font has comprehensive glyph set including all widely used ligatures. Designed by Santhosh Thottingal. Maintained by SMC",
+    "description": "Multipurpose font for body and titles, following a spiral theme and curves of Malayalam",
     "pname": "font-smc-manjari",
     "version": "20241013"
   },
   "legacyPackages.x86_64-linux.font-smc-meera": {
-    "description": "Meera font is a Malayalam font designed by Hussain K H and maintained by Swathanthra Malayalam Computing project. This is a comprehensive Malayalam font with 1000+ glyphs for all common Malayalam ligatures. Maintained by SMC",
+    "description": "Comprehensive Malayalam font with 1000+ glyphs for all common Malayalam ligatures",
     "pname": "font-smc-meera",
     "version": "20241013"
   },
@@ -50050,7 +50060,7 @@
     "version": "20241013"
   },
   "legacyPackages.x86_64-linux.font-smc-rachana": {
-    "description": "Rachana is one of the first traditional orthographic Malayalam unicode typefaces and is still widely used. Designed by K H Hussain. This is the last version maintained by SMC.",
+    "description": "Rachana is one of the first traditional orthographic Malayalam unicode typefaces and is still widely used",
     "pname": "font-smc-rachana",
     "version": "20241013"
   },
@@ -50722,7 +50732,7 @@
   "legacyPackages.x86_64-linux.fractal": {
     "description": "Matrix group messaging app",
     "pname": "fractal",
-    "version": "14.3"
+    "version": "14.4"
   },
   "legacyPackages.x86_64-linux.fragment-mono": {
     "description": "Helvetica Monospace Coding Font",
@@ -51147,7 +51157,7 @@
   "legacyPackages.x86_64-linux.freebsd.iwlwifi-firmware": {
     "description": "Intel Wifi Firmware for FreeBSD",
     "pname": "iwlwifi-firmware",
-    "version": "20261124"
+    "version": "20261224"
   },
   "legacyPackages.x86_64-linux.freebsd.jail": {
     "description": "",
@@ -53317,7 +53327,7 @@
   "legacyPackages.x86_64-linux.garm-reconcile": {
     "description": "Declarative configuration for GARM",
     "pname": "garm-reconcile",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "legacyPackages.x86_64-linux.garmin-grafana": {
     "description": "Export Garmin data to InfluxDB",
@@ -55667,7 +55677,7 @@
   "legacyPackages.x86_64-linux.gifsicle": {
     "description": "Command-line tool for creating, editing, and getting information about GIF images and animations",
     "pname": "gifsicle",
-    "version": "1.98"
+    "version": "1.100"
   },
   "legacyPackages.x86_64-linux.gifski": {
     "description": "GIF encoder based on libimagequant (pngquant)",
@@ -56737,7 +56747,7 @@
   "legacyPackages.x86_64-linux.gitify": {
     "description": "GitHub notifications on your menu bar",
     "pname": "gitify",
-    "version": "8.2.0"
+    "version": "8.4.0"
   },
   "legacyPackages.x86_64-linux.gitingest": {
     "description": "Replace 'hub' with 'ingest' in any github url to get a prompt-friendly extract of a codebase",
@@ -57027,7 +57037,7 @@
   "legacyPackages.x86_64-linux.gixy": {
     "description": "NGINX Configuration Security Scanner & Performance Checker",
     "pname": "gixy",
-    "version": "0.13.0"
+    "version": "0.13.1"
   },
   "legacyPackages.x86_64-linux.giza": {
     "description": "Scientific plotting library for C/Fortran",
@@ -57122,7 +57132,7 @@
   "legacyPackages.x86_64-linux.glances": {
     "description": "Cross-platform curses-based monitoring tool",
     "pname": "glances",
-    "version": "5.0.0.1"
+    "version": "5.0.1"
   },
   "legacyPackages.x86_64-linux.glasgow": {
     "description": "Software for Glasgow, a digital interface multitool",
@@ -66827,7 +66837,7 @@
   "legacyPackages.x86_64-linux.gnupg_25_experimental": {
     "description": "Experimental release of the GNU Privacy Guard, a GPL OpenPGP implementation.",
     "pname": "gnupg",
-    "version": "2.5.24"
+    "version": "2.5.25"
   },
   "legacyPackages.x86_64-linux.gnuplot": {
     "description": "Portable command-line driven graphing utility for many platforms",
@@ -67572,7 +67582,7 @@
   "legacyPackages.x86_64-linux.godevccu": {
     "description": "Virtual HomeMatic CCU with XML-RPC & JSON-RPC servers",
     "pname": "godevccu",
-    "version": "0.11.0"
+    "version": "0.15.0"
   },
   "legacyPackages.x86_64-linux.godini": {
     "description": "INI Configuration Management Tool",
@@ -68402,7 +68412,7 @@
   "legacyPackages.x86_64-linux.google-alloydb-auth-proxy": {
     "description": "Utility for connecting securely to your AlloyDB instances",
     "pname": "google-alloydb-auth-proxy",
-    "version": "1.18.0"
+    "version": "1.19.0"
   },
   "legacyPackages.x86_64-linux.google-amber": {
     "description": "Multi-API shader test framework",
@@ -68572,7 +68582,7 @@
   "legacyPackages.x86_64-linux.goperf": {
     "description": "Tools and packages for analyzing Go benchmark results",
     "pname": "goperf",
-    "version": "0-unstable-2026-11-17"
+    "version": "0-unstable-2026-12-09"
   },
   "legacyPackages.x86_64-linux.gopher": {
     "description": "Ncurses gopher client",
@@ -68582,7 +68592,7 @@
   "legacyPackages.x86_64-linux.gopher64": {
     "description": "N64 emulator",
     "pname": "gopher64",
-    "version": "1.2.2"
+    "version": "1.2.6"
   },
   "legacyPackages.x86_64-linux.gophernicus": {
     "description": "Modern full-featured (and hopefully) secure gopher daemon",
@@ -68677,7 +68687,7 @@
   "legacyPackages.x86_64-linux.goreleaser": {
     "description": "Deliver Go binaries as fast and easily as possible",
     "pname": "goreleaser",
-    "version": "2.20.6"
+    "version": "2.20.7"
   },
   "legacyPackages.x86_64-linux.goreman": {
     "description": "Foreman clone written in go language",
@@ -70312,7 +70322,7 @@
   "legacyPackages.x86_64-linux.grimblast": {
     "description": "Helper for screenshots within Hyprland, based on grimshot",
     "pname": "grimblast",
-    "version": "0.1-unstable-2026-12-03"
+    "version": "0.1-unstable-2026-12-16"
   },
   "legacyPackages.x86_64-linux.grimmory": {
     "description": "Grimmory is a self-hosted library for your ebooks, comics and audiobooks.",
@@ -70517,7 +70527,7 @@
   "legacyPackages.x86_64-linux.grpc_cli": {
     "description": "Command line tool for interacting with grpc services",
     "pname": "grpc_cli",
-    "version": "1.85.2"
+    "version": "1.86.1"
   },
   "legacyPackages.x86_64-linux.grpcui": {
     "description": "Interactive web UI for gRPC, along the lines of postman",
@@ -70917,7 +70927,7 @@
   "legacyPackages.x86_64-linux.gthumb": {
     "description": "Image browser and viewer for GNOME",
     "pname": "gthumb",
-    "version": "4.0.3"
+    "version": "4.0.4"
   },
   "legacyPackages.x86_64-linux.gti": {
     "description": "Humorous typo-based git runner; drives a car over the terminal",
@@ -170592,7 +170602,7 @@
   "legacyPackages.x86_64-linux.hasklig": {
     "description": "Font with ligatures for Haskell code based off Source Code Pro",
     "pname": "hasklig",
-    "version": "1.1"
+    "version": "1.2"
   },
   "legacyPackages.x86_64-linux.hassil": {
     "description": "Intent parsing for Home Assistant",
@@ -171934,6 +171944,11 @@
     "pname": "hledger-interest",
     "version": "1.6.7"
   },
+  "legacyPackages.x86_64-linux.hledger-lsp": {
+    "description": "Language server and formatter for hledger journal files",
+    "pname": "hledger-lsp",
+    "version": "0.4.5"
+  },
   "legacyPackages.x86_64-linux.hledger-ui": {
     "description": "Terminal interface for the hledger accounting system",
     "pname": "hledger-ui",
@@ -172357,7 +172372,7 @@
   "legacyPackages.x86_64-linux.home-assistant-custom-components.homematicip_local": {
     "description": "Custom Home Assistant Component for HomeMatic",
     "pname": "python3.14-SukramJ-homematicip_local",
-    "version": "2.13.0"
+    "version": "2.14.0"
   },
   "legacyPackages.x86_64-linux.home-assistant-custom-components.homewhiz": {
     "description": "Home Assistant custom component for devices that can connect to HomeWhiz mobile app (Beko, Grundig, Arcelik)",
@@ -177219,6 +177234,11 @@
     "pname": "igmpproxy",
     "version": "0.4"
   },
+  "legacyPackages.x86_64-linux.igname": {
+    "description": "A fast native, event-stream yaml parser",
+    "pname": "igname",
+    "version": "0.1.1"
+  },
   "legacyPackages.x86_64-linux.ignite-cli": {
     "description": "All-in-one platform to build, launch, and maintain any crypto application on a sovereign and secured blockchain",
     "pname": "ignite-cli",
@@ -177542,7 +177562,7 @@
   "legacyPackages.x86_64-linux.imgpkg": {
     "description": "Store application configuration files in Docker/OCI registries",
     "pname": "imgpkg",
-    "version": "0.49.0"
+    "version": "0.49.2"
   },
   "legacyPackages.x86_64-linux.imgproxy": {
     "description": "Fast and secure on-the-fly image processing server written in Go",
@@ -177627,7 +177647,7 @@
   "legacyPackages.x86_64-linux.immich-kiosk": {
     "description": "Lightweight slideshow for running on kiosk devices and browsers that uses Immich as a data source",
     "pname": "immich-kiosk",
-    "version": "0.44.2"
+    "version": "0.48.1"
   },
   "legacyPackages.x86_64-linux.immich-machine-learning": {
     "description": "Self-hosted photo and video backup solution (machine learning component)",
@@ -177663,6 +177683,11 @@
     "description": "Impacket protocols and Active Directory tools",
     "pname": "impacket-rs",
     "version": "0.10.0"
+  },
+  "legacyPackages.x86_64-linux.impacto": {
+    "description": "Reimplementation of the MAGES. visual novel engine",
+    "pname": "impacto",
+    "version": "1.0.0"
   },
   "legacyPackages.x86_64-linux.impactor": {
     "description": "Cross-platform iOS/iPadOS/tvOS sideloading application",
@@ -178182,7 +178207,7 @@
   "legacyPackages.x86_64-linux.influxdb-mcp-server": {
     "description": "An MCP Server for querying InfluxDB",
     "pname": "influxdb-mcp-server",
-    "version": "0.5.0"
+    "version": "0.5.1"
   },
   "legacyPackages.x86_64-linux.influxdb2": {
     "description": "",
@@ -179142,7 +179167,7 @@
   "legacyPackages.x86_64-linux.ip2location-c": {
     "description": "Library to look up locations of host names and IP addresses",
     "pname": "ip2location-c",
-    "version": "8.7.0"
+    "version": "8.7.1"
   },
   "legacyPackages.x86_64-linux.ip2unix": {
     "description": "Turn IP sockets into Unix domain sockets",
@@ -179927,7 +179952,7 @@
   "legacyPackages.x86_64-linux.ixwebsocket": {
     "description": "C++ library for WebSocket client and server development",
     "pname": "ixwebsocket",
-    "version": "12.1.0"
+    "version": "13.0.0"
   },
   "legacyPackages.x86_64-linux.izrss": {
     "description": "RSS feed reader for the terminal written in Go",
@@ -182127,7 +182152,7 @@
   "legacyPackages.x86_64-linux.jumppad": {
     "description": "Tool for building modern cloud native development environments",
     "pname": "jumppad",
-    "version": "0.29.0"
+    "version": "0.30.0"
   },
   "legacyPackages.x86_64-linux.jumpy": {
     "description": "Tactical 2D shooter played by up to 4 players online or on a shared screen",
@@ -182762,7 +182787,7 @@
   "legacyPackages.x86_64-linux.kanata": {
     "description": "Tool to improve keyboard comfort and usability with advanced customization",
     "pname": "kanata",
-    "version": "1.12.0"
+    "version": "1.13.0"
   },
   "legacyPackages.x86_64-linux.kanata-config-aekeynox": {
     "description": "Kanata implementation of the Arsenik keymap",
@@ -182772,12 +182797,12 @@
   "legacyPackages.x86_64-linux.kanata-with-cmd": {
     "description": "Tool to improve keyboard comfort and usability with advanced customization",
     "pname": "kanata",
-    "version": "1.12.0"
+    "version": "1.13.0"
   },
   "legacyPackages.x86_64-linux.kanban": {
     "description": "Terminal-based project management solution",
     "pname": "kanban",
-    "version": "0.9.0"
+    "version": "0.14.0"
   },
   "legacyPackages.x86_64-linux.kanboard": {
     "description": "Kanban project management software",
@@ -186172,7 +186197,7 @@
   "legacyPackages.x86_64-linux.ketesa": {
     "description": "Admin UI for Matrix servers, formerly Synapse Admin. Drop-in replacement with extended features, multi-backend support, and visual customization",
     "pname": "ketesa",
-    "version": "1.5.2"
+    "version": "1.5.3"
   },
   "legacyPackages.x86_64-linux.keto": {
     "description": "Scalable and customizable permission server ",
@@ -186292,7 +186317,7 @@
   "legacyPackages.x86_64-linux.keycloakPlugins.keycloak-discord": {
     "description": "Keycloak Identity Provider extension for Discord",
     "pname": "keycloak-discord",
-    "version": "1.4.0"
+    "version": "1.4.1"
   },
   "legacyPackages.x86_64-linux.keycloakPlugins.keycloak-enforce-mfa-authenticator": {
     "description": "Keycloak authenticator that enforces MFA",
@@ -186307,12 +186332,12 @@
   "legacyPackages.x86_64-linux.keycloakPlugins.keycloak-magic-link": {
     "description": "Magic Link Authentication for Keycloak",
     "pname": "keycloak-magic-link",
-    "version": "0.94"
+    "version": "0.100"
   },
   "legacyPackages.x86_64-linux.keycloakPlugins.keycloak-orgs": {
     "description": "Multi-tenancy on a single Keycloak realm via first-class organization objects",
     "pname": "keycloak-orgs",
-    "version": "0.205"
+    "version": "0.217"
   },
   "legacyPackages.x86_64-linux.keycloakPlugins.keycloak-remember-me-authenticator": {
     "description": "Custom authenticator for remembering the user logging in, even if no \"Remember me\" flag is set",
@@ -186642,12 +186667,12 @@
   "legacyPackages.x86_64-linux.kilo": {
     "description": "Terminal User Interface for Kilo Code",
     "pname": "kilo",
-    "version": "7.8.27"
+    "version": "7.10.0"
   },
   "legacyPackages.x86_64-linux.kilocode-cli": {
     "description": "Terminal User Interface for Kilo Code",
     "pname": "kilo",
-    "version": "7.8.27"
+    "version": "7.10.0"
   },
   "legacyPackages.x86_64-linux.kimai": {
     "description": "Web-based multi-user time-tracking application",
@@ -188922,7 +188947,7 @@
   "legacyPackages.x86_64-linux.kwi": {
     "description": "Modern and fast terminal for KDE Plasma and other desktops",
     "pname": "kwi",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "legacyPackages.x86_64-linux.kwin-script-geometry-change": {
     "description": "KWin animation for windows moved or resized by programs or scripts",
@@ -189052,7 +189077,7 @@
   "legacyPackages.x86_64-linux.labwc-tweaks": {
     "description": "Configuration gui app for labwc",
     "pname": "labwc-tweaks",
-    "version": "0.1.0"
+    "version": "0.3.0"
   },
   "legacyPackages.x86_64-linux.labwc-tweaks-gtk": {
     "description": "Configuration gui app for labwc; gtk fork",
@@ -190332,7 +190357,7 @@
   "legacyPackages.x86_64-linux.leviculum": {
     "description": "Full Rust implementation of the Reticulum network stack, for embedded, server, desktop and mobile",
     "pname": "leviculum",
-    "version": "0.9.0"
+    "version": "0.9.1"
   },
   "legacyPackages.x86_64-linux.levmar": {
     "description": "ANSI C implementations of Levenberg-Marquardt, usable also from C++",
@@ -192282,7 +192307,7 @@
   "legacyPackages.x86_64-linux.libghostty-vt": {
     "description": "Ghostty's VT (terminal sequence) parsing library",
     "pname": "libghostty-vt",
-    "version": "1.0.2"
+    "version": "1.1.0"
   },
   "legacyPackages.x86_64-linux.libghostty-vt-0_1": {
     "description": "Ghostty's VT (terminal sequence) parsing library",
@@ -194672,7 +194697,7 @@
   "legacyPackages.x86_64-linux.libretro.atari800": {
     "description": "Port of Atari800 to libretro",
     "pname": "libretro-atari800",
-    "version": "0-unstable-2026-11-28"
+    "version": "0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.libretro.beetle-gba": {
     "description": "Port of Mednafen's GameBoy Advance core to libretro",
@@ -194707,12 +194732,12 @@
   "legacyPackages.x86_64-linux.libretro.beetle-psx": {
     "description": "Port of Mednafen's PSX Engine core to libretro",
     "pname": "libretro-mednafen-psx",
-    "version": "0-unstable-2026-12-11"
+    "version": "0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.libretro.beetle-psx-hw": {
     "description": "Port of Mednafen's PSX Engine core to libretro (with hardware acceleration support)",
     "pname": "libretro-mednafen-psx-hw",
-    "version": "0-unstable-2026-12-11"
+    "version": "0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.libretro.beetle-saturn": {
     "description": "Port of Mednafen's Saturn core to libretro",
@@ -194827,7 +194852,7 @@
   "legacyPackages.x86_64-linux.libretro.fbneo": {
     "description": "Port of FBNeo to libretro",
     "pname": "libretro-fbneo",
-    "version": "0-unstable-2026-12-11"
+    "version": "0-unstable-2026-12-21"
   },
   "legacyPackages.x86_64-linux.libretro.fceumm": {
     "description": "FCEUmm libretro port",
@@ -194837,7 +194862,7 @@
   "legacyPackages.x86_64-linux.libretro.flycast": {
     "description": "Flycast libretro port",
     "pname": "libretro-flycast",
-    "version": "0-unstable-2026-12-12"
+    "version": "0-unstable-2026-12-24"
   },
   "legacyPackages.x86_64-linux.libretro.fmsx": {
     "description": "FMSX libretro port",
@@ -194852,7 +194877,7 @@
   "legacyPackages.x86_64-linux.libretro.freeintv": {
     "description": "FreeIntv libretro port",
     "pname": "libretro-freeintv",
-    "version": "0-unstable-2026-11-28"
+    "version": "0-unstable-2026-12-15"
   },
   "legacyPackages.x86_64-linux.libretro.fuse": {
     "description": "Port of the Fuse Unix Spectrum Emulator to libretro",
@@ -194922,7 +194947,7 @@
   "legacyPackages.x86_64-linux.libretro.mame": {
     "description": "Port of MAME to libretro",
     "pname": "libretro-mame",
-    "version": "0-unstable-2026-12-11"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.libretro.mame2000": {
     "description": "Port of MAME ~2000 to libretro, compatible with MAME 0.37b5 sets",
@@ -195082,7 +195107,7 @@
   "legacyPackages.x86_64-linux.libretro.puae": {
     "description": "Amiga emulator based on WinUAE",
     "pname": "libretro-puae",
-    "version": "0-unstable-2026-12-02"
+    "version": "0-unstable-2026-12-14"
   },
   "legacyPackages.x86_64-linux.libretro.puae2021": {
     "description": "Amiga emulator based on WinUAE (Version 2021)",
@@ -197017,7 +197042,7 @@
   "legacyPackages.x86_64-linux.libxc": {
     "description": "Library of exchange-correlation functionals for density-functional theory",
     "pname": "libxc",
-    "version": "7.2.1"
+    "version": "7.2.2"
   },
   "legacyPackages.x86_64-linux.libxc_6": {
     "description": "Library of exchange-correlation functionals for density-functional theory",
@@ -198077,7 +198102,7 @@
   "legacyPackages.x86_64-linux.lintspec": {
     "description": "Blazingly fast linter for NatSpec comments in Solidity code",
     "pname": "lintspec",
-    "version": "0.20.0"
+    "version": "0.21.0"
   },
   "legacyPackages.x86_64-linux.linux": {
     "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper)",
@@ -198102,7 +198127,7 @@
   "legacyPackages.x86_64-linux.linux-firmware": {
     "description": "Binary firmware collection packaged by kernel.org",
     "pname": "linux-firmware",
-    "version": "20261124"
+    "version": "20261224"
   },
   "legacyPackages.x86_64-linux.linux-gpib": {
     "description": "Support package for GPIB (IEEE 488) hardware",
@@ -199037,7 +199062,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_1.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_1.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -199892,7 +199917,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_12.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_12.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -200747,7 +200772,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_18.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_18.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -201597,7 +201622,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_6.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_6_6.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -202452,7 +202477,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_7_3.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_7_3.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -203307,7 +203332,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_7_4.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_7_4.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -204162,7 +204187,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_xanmod.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_xanmod.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -205017,7 +205042,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_xanmod_latest.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_xanmod_latest.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -205872,7 +205897,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_xanmod_stable.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_xanmod_stable.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -206727,7 +206752,7 @@
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_zen.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxKernel.packages.linux_zen.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -207582,7 +207607,7 @@
   "legacyPackages.x86_64-linux.linuxPackages.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxPackages.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -208442,7 +208467,7 @@
   "legacyPackages.x86_64-linux.linuxPackages_latest.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxPackages_latest.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -209297,7 +209322,7 @@
   "legacyPackages.x86_64-linux.linuxPackages_xanmod.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxPackages_xanmod.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -210152,7 +210177,7 @@
   "legacyPackages.x86_64-linux.linuxPackages_xanmod_latest.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxPackages_xanmod_latest.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -211007,7 +211032,7 @@
   "legacyPackages.x86_64-linux.linuxPackages_xanmod_stable.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxPackages_xanmod_stable.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -211862,7 +211887,7 @@
   "legacyPackages.x86_64-linux.linuxPackages_zen.xpad-noone": {
     "description": "Xpad driver from the Linux kernel with support for Xbox One controllers removed",
     "pname": "xpad-noone",
-    "version": "0-unstable-2024-01-10"
+    "version": "0-unstable-2026-12-18"
   },
   "legacyPackages.x86_64-linux.linuxPackages_zen.xpadneo": {
     "description": "Advanced Linux driver for Xbox One wireless controllers",
@@ -212027,7 +212052,7 @@
   "legacyPackages.x86_64-linux.linyaps": {
     "description": "Cross-distribution package manager with sandboxed apps and shared runtime",
     "pname": "linyaps",
-    "version": "1.14.4"
+    "version": "1.14.6"
   },
   "legacyPackages.x86_64-linux.linyaps-box": {
     "description": "Simple OCI runtime mainly used by linyaps",
@@ -212922,7 +212947,7 @@
   "legacyPackages.x86_64-linux.llmfit": {
     "description": "TUI to find LLM models right sized for the system's RAM, CPU, and GPU",
     "pname": "llmfit",
-    "version": "1.1.26"
+    "version": "1.1.27"
   },
   "legacyPackages.x86_64-linux.llmserve": {
     "description": "TUI for serving local LLM models",
@@ -222249,6 +222274,11 @@
     "pname": "lumafly",
     "version": "3.3.0.0-unstable-2026-10-15"
   },
+  "legacyPackages.x86_64-linux.lume": {
+    "description": "Create and run macOS and Linux VMs on Apple silicon from the CLI, a local HTTP API or MCP",
+    "pname": "lume",
+    "version": "0.11.0"
+  },
   "legacyPackages.x86_64-linux.lumen": {
     "description": "Fast terminal diff viewer and code review TUI",
     "pname": "lumen",
@@ -222297,7 +222327,7 @@
   "legacyPackages.x86_64-linux.lunar-client": {
     "description": "Free Minecraft client with mods, cosmetics, and performance boost",
     "pname": "lunarclient",
-    "version": "3.8.4"
+    "version": "3.8.8"
   },
   "legacyPackages.x86_64-linux.lunarml": {
     "description": "Standard ML compiler that produces Lua/JavaScript",
@@ -223572,7 +223602,7 @@
   "legacyPackages.x86_64-linux.maltego": {
     "description": "Open source intelligence and forensics application, enabling to easily gather information about DNS, domains, IP addresses, websites, persons, and so on",
     "pname": "maltego",
-    "version": "4.14.0"
+    "version": "4.15.0"
   },
   "legacyPackages.x86_64-linux.malwoverview": {
     "description": "Tool for threat hunting and gathering intel information from various sources",
@@ -224482,12 +224512,12 @@
   "legacyPackages.x86_64-linux.mate-panel": {
     "description": "MATE panel",
     "pname": "mate-panel",
-    "version": "1.28.7"
+    "version": "1.28.8"
   },
   "legacyPackages.x86_64-linux.mate-panel-with-applets": {
     "description": "MATE panel",
     "pname": "mate-panel-with-applets",
-    "version": "1.28.7"
+    "version": "1.28.8"
   },
   "legacyPackages.x86_64-linux.mate-polkit": {
     "description": "Integrates polkit authentication for MATE desktop",
@@ -224567,7 +224597,7 @@
   "legacyPackages.x86_64-linux.mate.atril": {
     "description": "Simple multi-page document viewer for the MATE desktop",
     "pname": "atril",
-    "version": "1.28.8"
+    "version": "1.28.10"
   },
   "legacyPackages.x86_64-linux.mate.caja": {
     "description": "File manager for the MATE desktop",
@@ -224692,12 +224722,12 @@
   "legacyPackages.x86_64-linux.mate.mate-panel": {
     "description": "MATE panel",
     "pname": "mate-panel",
-    "version": "1.28.7"
+    "version": "1.28.8"
   },
   "legacyPackages.x86_64-linux.mate.mate-panel-with-applets": {
     "description": "MATE panel",
     "pname": "mate-panel-with-applets",
-    "version": "1.28.7"
+    "version": "1.28.8"
   },
   "legacyPackages.x86_64-linux.mate.mate-polkit": {
     "description": "Integrates polkit authentication for MATE desktop",
@@ -225157,7 +225187,7 @@
   "legacyPackages.x86_64-linux.mautrix-meta": {
     "description": "Matrix-Meta puppeting bridge",
     "pname": "mautrix-meta",
-    "version": "26.11"
+    "version": "26.12"
   },
   "legacyPackages.x86_64-linux.mautrix-signal": {
     "description": "Matrix-Signal puppeting bridge",
@@ -225492,7 +225522,7 @@
   "legacyPackages.x86_64-linux.mcp-hub": {
     "description": "Centralized manager for Model Context Protocol (MCP) servers",
     "pname": "mcp-hub",
-    "version": "4.2.1"
+    "version": "5.1.0"
   },
   "legacyPackages.x86_64-linux.mcp-k8s-go": {
     "description": "MCP server connecting to Kubernetes",
@@ -226252,7 +226282,7 @@
   "legacyPackages.x86_64-linux.melonloader-installer": {
     "description": "Automated installer for MelonLoader, the universal mod-loader for games built in the Unity Engine",
     "pname": "melonloader-installer",
-    "version": "4.4.0"
+    "version": "4.4.1"
   },
   "legacyPackages.x86_64-linux.melos": {
     "description": "Tool for managing Dart projects with multiple packages",
@@ -226967,7 +226997,7 @@
   "legacyPackages.x86_64-linux.mgba": {
     "description": "Modern GBA emulator with a focus on accuracy",
     "pname": "mgba",
-    "version": "0.10.5"
+    "version": "0.11.0"
   },
   "legacyPackages.x86_64-linux.mgitstatus": {
     "description": "Show uncommitted, untracked and unpushed changes for multiple Git repos",
@@ -227052,7 +227082,7 @@
   "legacyPackages.x86_64-linux.microcode-amd": {
     "description": "AMD Processor microcode patch",
     "pname": "amd-ucode",
-    "version": "20261124"
+    "version": "20261224"
   },
   "legacyPackages.x86_64-linux.microcode-intel": {
     "description": "Microcode for Intel processors",
@@ -227612,7 +227642,7 @@
   "legacyPackages.x86_64-linux.miniflux": {
     "description": "Minimalist and opinionated feed reader",
     "pname": "miniflux",
-    "version": "2.3.6"
+    "version": "2.3.7"
   },
   "legacyPackages.x86_64-linux.minify": {
     "description": "Go minifiers for web formats",
@@ -229112,7 +229142,7 @@
   "legacyPackages.x86_64-linux.mochi": {
     "description": "Simple markdown-powered SRS app",
     "pname": "mochi",
-    "version": "26.12.1"
+    "version": "26.12.2"
   },
   "legacyPackages.x86_64-linux.mockgen": {
     "description": "Mocking framework for the Go programming language",
@@ -231352,7 +231382,7 @@
   "legacyPackages.x86_64-linux.mtail": {
     "description": "Tool for extracting metrics from application logs",
     "pname": "mtail",
-    "version": "3.4.23"
+    "version": "3.5.2"
   },
   "legacyPackages.x86_64-linux.mtdev": {
     "description": "Multitouch Protocol Translation Library",
@@ -232524,6 +232554,11 @@
     "pname": "nanosvg",
     "version": "0-unstable-2026-07-10"
   },
+  "legacyPackages.x86_64-linux.nanosvg-fltk": {
+    "description": "Simple stupid SVG parser",
+    "pname": "nanosvg-fltk",
+    "version": "2022-12-22"
+  },
   "legacyPackages.x86_64-linux.nanotts": {
     "description": "Speech synthesizer commandline utility that improves pico2wave, included with SVOX PicoTTS",
     "pname": "nano-tts-unstable",
@@ -233137,7 +233172,7 @@
   "legacyPackages.x86_64-linux.nekoray": {
     "description": "Qt based cross-platform GUI proxy configuration manager",
     "pname": "throne",
-    "version": "1.4.6"
+    "version": "1.4.7"
   },
   "legacyPackages.x86_64-linux.nelm": {
     "description": "Kubernetes deployment tool, alternative to Helm 3",
@@ -233227,7 +233262,7 @@
   "legacyPackages.x86_64-linux.neocmakelsp": {
     "description": "CMake lsp based on tower-lsp and treesitter",
     "pname": "neocmakelsp",
-    "version": "0.12.0"
+    "version": "0.12.1"
   },
   "legacyPackages.x86_64-linux.neohtop": {
     "description": "Blazing-fast system monitoring for your desktop",
@@ -234877,7 +234912,7 @@
   "legacyPackages.x86_64-linux.nextvi": {
     "description": "Next version of neatvi (a small vi/ex editor)",
     "pname": "nextvi",
-    "version": "7.9"
+    "version": "7.10"
   },
   "legacyPackages.x86_64-linux.nexuiz": {
     "description": "Free fast-paced first-person shooter",
@@ -235417,7 +235452,7 @@
   "legacyPackages.x86_64-linux.niks3": {
     "description": "S3-backed Nix binary cache with garbage collection",
     "pname": "niks3",
-    "version": "1.19.0"
+    "version": "1.20.0"
   },
   "legacyPackages.x86_64-linux.nikto": {
     "description": "Web server scanner",
@@ -235562,7 +235597,7 @@
   "legacyPackages.x86_64-linux.niri-sidebar": {
     "description": "Lightweight, external sidebar manager for the Niri window manager",
     "pname": "niri-sidebar",
-    "version": "0.4.0"
+    "version": "0.5.0"
   },
   "legacyPackages.x86_64-linux.nirimod": {
     "description": "Visual configuration interface for the niri Wayland compositor",
@@ -235991,8 +236026,8 @@
   },
   "legacyPackages.x86_64-linux.nix-tour": {
     "description": "'the tour of nix' from nixcloud.io/tour as offline version",
-    "pname": "nix-tour-unstable",
-    "version": "2022-01-03"
+    "pname": "nix-tour",
+    "version": "0.0.1-unstable-2022-01-03"
   },
   "legacyPackages.x86_64-linux.nix-tree": {
     "description": "Interactively browse a Nix store paths dependencies",
@@ -237592,7 +237627,7 @@
   "legacyPackages.x86_64-linux.nomadnet": {
     "description": "Off-grid, resilient mesh communication",
     "pname": "nomadnet",
-    "version": "1.5.1"
+    "version": "1.5.2"
   },
   "legacyPackages.x86_64-linux.nominatim": {
     "description": "Search engine for OpenStreetMap data (DB, CLI)",
@@ -237977,7 +238012,7 @@
   "legacyPackages.x86_64-linux.nova": {
     "description": "Find outdated or deprecated Helm charts running in your cluster",
     "pname": "nova",
-    "version": "3.12.3"
+    "version": "3.12.5"
   },
   "legacyPackages.x86_64-linux.nova-filters": {
     "description": "LADSPA plugins based on filters of nova",
@@ -238647,7 +238682,7 @@
   "legacyPackages.x86_64-linux.numr": {
     "description": "Text calculator inspired by Numi - natural language expressions, variables, unit conversions",
     "pname": "numr",
-    "version": "0.9.3"
+    "version": "0.11.2"
   },
   "legacyPackages.x86_64-linux.numsa": {
     "description": "Solvent accessible surface area calculation",
@@ -238661,8 +238696,8 @@
   },
   "legacyPackages.x86_64-linux.numworks-udev-rules": {
     "description": "Udev rules for Numworks calculators",
-    "pname": "numworks-udev-rules-unstable",
-    "version": "2020-08-31"
+    "pname": "numworks-udev-rules",
+    "version": "0-unstable-2026-12-06"
   },
   "legacyPackages.x86_64-linux.nunicode": {
     "description": "Fast, small and portable Unicode library with SQLite extension",
@@ -239222,7 +239257,7 @@
   "legacyPackages.x86_64-linux.oasdiff": {
     "description": "Find breaking changes in OpenAPI specifications",
     "pname": "oasdiff",
-    "version": "1.43.0"
+    "version": "1.46.0"
   },
   "legacyPackages.x86_64-linux.oath-toolkit": {
     "description": "Components for building one-time password authentication systems",
@@ -239692,7 +239727,7 @@
   "legacyPackages.x86_64-linux.obscura": {
     "description": "Headless browser for AI agents and web scraping",
     "pname": "obscura",
-    "version": "0.2.5"
+    "version": "0.2.9"
   },
   "legacyPackages.x86_64-linux.obsidian": {
     "description": "Powerful knowledge base that works on top of a local folder of plain text Markdown files",
@@ -254312,7 +254347,7 @@
   "legacyPackages.x86_64-linux.oci-cli": {
     "description": "Command Line Interface for Oracle Cloud Infrastructure",
     "pname": "oci-cli",
-    "version": "3.98.0"
+    "version": "3.99.1"
   },
   "legacyPackages.x86_64-linux.oci-seccomp-bpf-hook": {
     "description": "OCI hook to trace syscalls and generate a seccomp profile ",
@@ -254387,7 +254422,7 @@
   "legacyPackages.x86_64-linux.ocrmypdf": {
     "description": "Adds an OCR text layer to scanned PDF files, allowing them to be searched",
     "pname": "ocrmypdf",
-    "version": "17.15.1"
+    "version": "17.16.0"
   },
   "legacyPackages.x86_64-linux.ocrodjvu": {
     "description": "Wrapper for OCR systems that allows you to perform OCR on DjVu files",
@@ -255087,7 +255122,7 @@
   "legacyPackages.x86_64-linux.oh-my-rime": {
     "description": "Rime configuration template with multiple Chinese input schemas",
     "pname": "oh-my-rime",
-    "version": "0-unstable-2026-12-13"
+    "version": "0-unstable-2026-12-22"
   },
   "legacyPackages.x86_64-linux.oh-my-zsh": {
     "description": "Framework for managing your zsh configuration",
@@ -255217,27 +255252,27 @@
   "legacyPackages.x86_64-linux.ollama": {
     "description": "Get up and running with large language models locally",
     "pname": "ollama",
-    "version": "0.40.25"
+    "version": "0.40.26"
   },
   "legacyPackages.x86_64-linux.ollama-cpu": {
     "description": "Get up and running with large language models locally",
     "pname": "ollama",
-    "version": "0.40.25"
+    "version": "0.40.26"
   },
   "legacyPackages.x86_64-linux.ollama-cuda": {
     "description": "Get up and running with large language models locally, using CUDA for NVIDIA GPU acceleration",
     "pname": "ollama",
-    "version": "0.40.25"
+    "version": "0.40.26"
   },
   "legacyPackages.x86_64-linux.ollama-rocm": {
     "description": "Get up and running with large language models locally, using ROCm for AMD GPU acceleration",
     "pname": "ollama",
-    "version": "0.40.25"
+    "version": "0.40.26"
   },
   "legacyPackages.x86_64-linux.ollama-vulkan": {
     "description": "Get up and running with large language models locally, using Vulkan for generic GPU acceleration",
     "pname": "ollama",
-    "version": "0.40.25"
+    "version": "0.40.26"
   },
   "legacyPackages.x86_64-linux.ollaya": {
     "description": "Run open decision models locally behind a TypeSafe-compatible API",
@@ -255357,7 +255392,7 @@
   "legacyPackages.x86_64-linux.omp": {
     "description": "Terminal-based coding agent with multi-model support",
     "pname": "omp",
-    "version": "19.8.11"
+    "version": "19.8.14"
   },
   "legacyPackages.x86_64-linux.ompl": {
     "description": "Library of sampling-based motion algorithms for robotics",
@@ -257232,7 +257267,7 @@
   "legacyPackages.x86_64-linux.openlierox": {
     "description": "Real-time game with Worms-like shooting",
     "pname": "openlierox",
-    "version": "0.58_rc5"
+    "version": "20260717.2"
   },
   "legacyPackages.x86_64-linux.openlilylib-fonts.beethoven": {
     "description": "beethoven font for LilyPond",
@@ -258136,7 +258171,7 @@
   },
   "legacyPackages.x86_64-linux.openttd-nml": {
     "description": "Compiler for OpenTTD NML files",
-    "pname": "openttd-nml",
+    "pname": "nml",
     "version": "0.9.0"
   },
   "legacyPackages.x86_64-linux.openttd-opengfx": {
@@ -258277,7 +258312,7 @@
   "legacyPackages.x86_64-linux.openvpn": {
     "description": "Robust and highly flexible tunneling application",
     "pname": "openvpn",
-    "version": "2.6.23"
+    "version": "2.6.24"
   },
   "legacyPackages.x86_64-linux.openvpn-auth-ldap": {
     "description": "LDAP authentication plugin for OpenVPN",
@@ -258332,7 +258367,7 @@
   "legacyPackages.x86_64-linux.openxcom-extended": {
     "description": "Extended fork of OpenXcom, an open source clone of UFO: Enemy Unknown and X-COM: Terror From the Deep",
     "pname": "openxcom-extended",
-    "version": "8.7.1"
+    "version": "8.7.2"
   },
   "legacyPackages.x86_64-linux.openxr-loader": {
     "description": "Khronos OpenXR loader",
@@ -258885,7 +258920,7 @@
     "version": "2026.05.27-11"
   },
   "legacyPackages.x86_64-linux.orioledb": {
-    "description": "",
+    "description": "Cloud-native storage engine for PostgreSQL (with the following extensions: orioledb-1.10.3)",
     "pname": "orioledb-postgres-and-plugins",
     "version": "18.4"
   },
@@ -259632,7 +259667,7 @@
   "legacyPackages.x86_64-linux.oxvg": {
     "description": "Vector image toolchain",
     "pname": "oxvg",
-    "version": "0.0.10"
+    "version": "0.0.11"
   },
   "legacyPackages.x86_64-linux.oxwm": {
     "description": "Dynamic window manager written in Zig, inspired by dwm",
@@ -262037,7 +262072,7 @@
   "legacyPackages.x86_64-linux.pdfpc": {
     "description": "Presenter console with multi-monitor support for PDF files",
     "pname": "pdfpc",
-    "version": "4.7.0"
+    "version": "4.8.0"
   },
   "legacyPackages.x86_64-linux.pdfposter": {
     "description": "Split large pages of a PDF into smaller ones for poster printing",
@@ -262137,7 +262172,7 @@
   "legacyPackages.x86_64-linux.pdm": {
     "description": "Modern Python package and dependency manager supporting the latest PEP standards",
     "pname": "pdm",
-    "version": "2.29.8"
+    "version": "2.30.0"
   },
   "legacyPackages.x86_64-linux.pdns": {
     "description": "Authoritative DNS server",
@@ -282397,7 +282432,7 @@
   "legacyPackages.x86_64-linux.pgfmt": {
     "description": "PostgreSQL SQL formatter",
     "pname": "pgfmt",
-    "version": "2.3.2"
+    "version": "2.3.7"
   },
   "legacyPackages.x86_64-linux.pgformatter": {
     "description": "PostgreSQL SQL syntax beautifier that can work as a console program or as a CGI",
@@ -282482,7 +282517,7 @@
   "legacyPackages.x86_64-linux.pgschema": {
     "description": "Terraform-style, declarative Postgres schema migration",
     "pname": "pgschema",
-    "version": "1.15.0"
+    "version": "2.0.1"
   },
   "legacyPackages.x86_64-linux.pgscv": {
     "description": "PostgreSQL ecosystem metrics collector",
@@ -282767,7 +282802,7 @@
   "legacyPackages.x86_64-linux.php83Extensions.datadog_trace": {
     "description": "Datadog Tracing PHP Client",
     "pname": "php-ddtrace",
-    "version": "2.0.0"
+    "version": "2.1.2"
   },
   "legacyPackages.x86_64-linux.php83Extensions.dba": {
     "description": "PHP upstream extension: dba",
@@ -283162,7 +283197,7 @@
   "legacyPackages.x86_64-linux.php83Extensions.swoole": {
     "description": "Coroutine-based concurrency library for PHP",
     "pname": "php-swoole",
-    "version": "6.3.1"
+    "version": "6.3.2"
   },
   "legacyPackages.x86_64-linux.php83Extensions.systemd": {
     "description": "PHP extension allowing native interaction with systemd and its journal",
@@ -283347,7 +283382,7 @@
   "legacyPackages.x86_64-linux.php83Packages.psalm": {
     "description": "Static analysis tool for finding errors in PHP applications",
     "pname": "psalm",
-    "version": "7.32.0"
+    "version": "7.45.2"
   },
   "legacyPackages.x86_64-linux.php84": {
     "description": "HTML-embedded scripting language",
@@ -283407,7 +283442,7 @@
   "legacyPackages.x86_64-linux.php84Extensions.datadog_trace": {
     "description": "Datadog Tracing PHP Client",
     "pname": "php-ddtrace",
-    "version": "2.0.0"
+    "version": "2.1.2"
   },
   "legacyPackages.x86_64-linux.php84Extensions.dba": {
     "description": "PHP upstream extension: dba",
@@ -283802,7 +283837,7 @@
   "legacyPackages.x86_64-linux.php84Extensions.swoole": {
     "description": "Coroutine-based concurrency library for PHP",
     "pname": "php-swoole",
-    "version": "6.3.1"
+    "version": "6.3.2"
   },
   "legacyPackages.x86_64-linux.php84Extensions.systemd": {
     "description": "PHP extension allowing native interaction with systemd and its journal",
@@ -283987,7 +284022,7 @@
   "legacyPackages.x86_64-linux.php84Packages.psalm": {
     "description": "Static analysis tool for finding errors in PHP applications",
     "pname": "psalm",
-    "version": "7.32.0"
+    "version": "7.45.2"
   },
   "legacyPackages.x86_64-linux.php85": {
     "description": "HTML-embedded scripting language",
@@ -284047,7 +284082,7 @@
   "legacyPackages.x86_64-linux.php85Extensions.datadog_trace": {
     "description": "Datadog Tracing PHP Client",
     "pname": "php-ddtrace",
-    "version": "2.0.0"
+    "version": "2.1.2"
   },
   "legacyPackages.x86_64-linux.php85Extensions.dba": {
     "description": "PHP upstream extension: dba",
@@ -284437,7 +284472,7 @@
   "legacyPackages.x86_64-linux.php85Extensions.swoole": {
     "description": "Coroutine-based concurrency library for PHP",
     "pname": "php-swoole",
-    "version": "6.3.1"
+    "version": "6.3.2"
   },
   "legacyPackages.x86_64-linux.php85Extensions.systemd": {
     "description": "PHP extension allowing native interaction with systemd and its journal",
@@ -284622,7 +284657,7 @@
   "legacyPackages.x86_64-linux.php85Packages.psalm": {
     "description": "Static analysis tool for finding errors in PHP applications",
     "pname": "psalm",
-    "version": "7.32.0"
+    "version": "7.45.2"
   },
   "legacyPackages.x86_64-linux.php86": {
     "description": "HTML-embedded scripting language",
@@ -284682,7 +284717,7 @@
   "legacyPackages.x86_64-linux.php86Extensions.datadog_trace": {
     "description": "Datadog Tracing PHP Client",
     "pname": "php-ddtrace",
-    "version": "2.0.0"
+    "version": "2.1.2"
   },
   "legacyPackages.x86_64-linux.php86Extensions.dba": {
     "description": "PHP upstream extension: dba",
@@ -285072,7 +285107,7 @@
   "legacyPackages.x86_64-linux.php86Extensions.swoole": {
     "description": "Coroutine-based concurrency library for PHP",
     "pname": "php-swoole",
-    "version": "6.3.1"
+    "version": "6.3.2"
   },
   "legacyPackages.x86_64-linux.php86Extensions.systemd": {
     "description": "PHP extension allowing native interaction with systemd and its journal",
@@ -285257,7 +285292,7 @@
   "legacyPackages.x86_64-linux.php86Packages.psalm": {
     "description": "Static analysis tool for finding errors in PHP applications",
     "pname": "psalm",
-    "version": "7.32.0"
+    "version": "7.45.2"
   },
   "legacyPackages.x86_64-linux.phpExtensions.amqp": {
     "description": "PHP extension to communicate with any AMQP compliant server",
@@ -285312,7 +285347,7 @@
   "legacyPackages.x86_64-linux.phpExtensions.datadog_trace": {
     "description": "Datadog Tracing PHP Client",
     "pname": "php-ddtrace",
-    "version": "2.0.0"
+    "version": "2.1.2"
   },
   "legacyPackages.x86_64-linux.phpExtensions.dba": {
     "description": "PHP upstream extension: dba",
@@ -285702,7 +285737,7 @@
   "legacyPackages.x86_64-linux.phpExtensions.swoole": {
     "description": "Coroutine-based concurrency library for PHP",
     "pname": "php-swoole",
-    "version": "6.3.1"
+    "version": "6.3.2"
   },
   "legacyPackages.x86_64-linux.phpExtensions.systemd": {
     "description": "PHP extension allowing native interaction with systemd and its journal",
@@ -285887,7 +285922,7 @@
   "legacyPackages.x86_64-linux.phpPackages.psalm": {
     "description": "Static analysis tool for finding errors in PHP applications",
     "pname": "psalm",
-    "version": "7.32.0"
+    "version": "7.45.2"
   },
   "legacyPackages.x86_64-linux.phpactor": {
     "description": "Mainly a PHP Language Server",
@@ -286692,7 +286727,7 @@
   "legacyPackages.x86_64-linux.pitchfork": {
     "description": "Daemons with DX",
     "pname": "pitchfork",
-    "version": "2.35.0"
+    "version": "2.40.0"
   },
   "legacyPackages.x86_64-linux.pithos": {
     "description": "Pandora Internet Radio player for GNOME",
@@ -287596,8 +287631,8 @@
   },
   "legacyPackages.x86_64-linux.pms": {
     "description": "Interactive Vim-like console client for MPD",
-    "pname": "pms-unstable",
-    "version": "2022-11-12"
+    "pname": "pms",
+    "version": "0.42-unstable-2022-11-12"
   },
   "legacyPackages.x86_64-linux.pmtiles": {
     "description": "Single-file utility for creating and working with PMTiles archives",
@@ -287636,8 +287671,8 @@
   },
   "legacyPackages.x86_64-linux.pngloss": {
     "description": "Lossy compression of PNG images",
-    "pname": "pngloss-unstable",
-    "version": "2020-11-25"
+    "pname": "pngloss",
+    "version": "1.0-unstable-2020-11-25"
   },
   "legacyPackages.x86_64-linux.pngnq": {
     "description": "PNG quantizer",
@@ -287725,6 +287760,11 @@
     "version": "10.34.0"
   },
   "legacyPackages.x86_64-linux.pnpm_11": {
+    "description": "Fast, disk space efficient package manager for JavaScript",
+    "pname": "pnpm",
+    "version": "11.29.1"
+  },
+  "legacyPackages.x86_64-linux.pnpm_11_27_0": {
     "description": "Fast, disk space efficient package manager for JavaScript",
     "pname": "pnpm",
     "version": "11.27.0"
@@ -290785,7 +290825,7 @@
     "version": "15.20"
   },
   "legacyPackages.x86_64-linux.postgresql_15_jit": {
-    "description": "",
+    "description": "Powerful, open source object-relational database system (with the following extensions: JIT)",
     "pname": "postgresql-and-plugins",
     "version": "15.20"
   },
@@ -290795,7 +290835,7 @@
     "version": "16.16"
   },
   "legacyPackages.x86_64-linux.postgresql_16_jit": {
-    "description": "",
+    "description": "Powerful, open source object-relational database system (with the following extensions: JIT)",
     "pname": "postgresql-and-plugins",
     "version": "16.16"
   },
@@ -290805,7 +290845,7 @@
     "version": "17.12"
   },
   "legacyPackages.x86_64-linux.postgresql_17_jit": {
-    "description": "",
+    "description": "Powerful, open source object-relational database system (with the following extensions: JIT)",
     "pname": "postgresql-and-plugins",
     "version": "17.12"
   },
@@ -290815,7 +290855,7 @@
     "version": "18.7"
   },
   "legacyPackages.x86_64-linux.postgresql_18_jit": {
-    "description": "",
+    "description": "Powerful, open source object-relational database system (with the following extensions: JIT)",
     "pname": "postgresql-and-plugins",
     "version": "18.7"
   },
@@ -290825,7 +290865,7 @@
     "version": "19.0"
   },
   "legacyPackages.x86_64-linux.postgresql_19_jit": {
-    "description": "",
+    "description": "Powerful, open source object-relational database system (with the following extensions: JIT)",
     "pname": "postgresql-and-plugins",
     "version": "19.0"
   },
@@ -290835,7 +290875,7 @@
     "version": "42.7.7"
   },
   "legacyPackages.x86_64-linux.postgresql_jit": {
-    "description": "",
+    "description": "Powerful, open source object-relational database system (with the following extensions: JIT)",
     "pname": "postgresql-and-plugins",
     "version": "18.7"
   },
@@ -290901,8 +290941,8 @@
   },
   "legacyPackages.x86_64-linux.potreeconverter": {
     "description": "Create multi res point cloud to use with potree",
-    "pname": "PotreeConverter-unstable",
-    "version": "2023-02-27"
+    "pname": "PotreeConverter",
+    "version": "2.1.1-unstable-2023-02-27"
   },
   "legacyPackages.x86_64-linux.pouf": {
     "description": "CLI program for produce fake data",
@@ -291139,6 +291179,11 @@
     "pname": "pqrs",
     "version": "0.3.2"
   },
+  "legacyPackages.x86_64-linux.pqsniff": {
+    "description": "Tool to check if TLS and QUIC connections use post-quantum key exchange",
+    "pname": "pqsniff",
+    "version": "0.3.0"
+  },
   "legacyPackages.x86_64-linux.pr-tracker": {
     "description": "Nixpkgs pull request channel tracker",
     "pname": "pr-tracker",
@@ -291147,7 +291192,7 @@
   "legacyPackages.x86_64-linux.praat": {
     "description": "Doing phonetics by computer",
     "pname": "praat",
-    "version": "7.0.03"
+    "version": "7.0.04"
   },
   "legacyPackages.x86_64-linux.practrand": {
     "description": "Suite of statistical tests and pseudo-random number generators",
@@ -291987,7 +292032,7 @@
   "legacyPackages.x86_64-linux.prometheus-klipper-exporter": {
     "description": "Prometheus Exporter for Klipper",
     "pname": "prometheus-klipper-exporter",
-    "version": "0.17.0"
+    "version": "0.18.0"
   },
   "legacyPackages.x86_64-linux.prometheus-knot-exporter": {
     "description": "Prometheus exporter for Knot DNS",
@@ -292192,7 +292237,7 @@
   "legacyPackages.x86_64-linux.prometheus-script-exporter": {
     "description": "Shell script prometheus exporter",
     "pname": "script_exporter",
-    "version": "3.3.1"
+    "version": "3.3.2"
   },
   "legacyPackages.x86_64-linux.prometheus-shelly-exporter": {
     "description": "Shelly humidity sensor exporter for prometheus",
@@ -292622,7 +292667,7 @@
   "legacyPackages.x86_64-linux.protolint": {
     "description": "Pluggable linter and fixer to enforce Protocol Buffer style and conventions",
     "pname": "protolint",
-    "version": "0.58.0"
+    "version": "0.59.1"
   },
   "legacyPackages.x86_64-linux.protolock": {
     "description": "Protocol Buffer companion tool. Track your .proto files and prevent changes to messages and services which impact API compatibility. https://protolock.dev",
@@ -292812,7 +292857,7 @@
   "legacyPackages.x86_64-linux.prowlarr": {
     "description": "Indexer manager/proxy built on the popular arr .net/reactjs base stack",
     "pname": "prowlarr",
-    "version": "3.1.0.5799"
+    "version": "3.2.1.5871"
   },
   "legacyPackages.x86_64-linux.prowler": {
     "description": "Security tool to perform Cloud Security best practices assessments",
@@ -292978,6 +293023,11 @@
     "description": "Handy utility to make decrypted PS3 disc dumps",
     "pname": "ps3-disc-dumper",
     "version": "4.6.0"
+  },
+  "legacyPackages.x86_64-linux.ps3dec": {
+    "description": "Decrypter for PlayStation 3 disc images",
+    "pname": "ps3dec",
+    "version": "3.0.0"
   },
   "legacyPackages.x86_64-linux.ps3iso-utils": {
     "description": "Estwald's PS3ISO utilities",
@@ -293382,7 +293432,7 @@
   "legacyPackages.x86_64-linux.pulumiPackages.pulumi-java": {
     "description": "Language host for Pulumi programs written in Java",
     "pname": "pulumi-java",
-    "version": "1.40.5"
+    "version": "1.40.7"
   },
   "legacyPackages.x86_64-linux.pulumiPackages.pulumi-kubernetes": {
     "description": "Kubernetes resource package, for the Pulumi infrastructure-as-code toolchain",
@@ -294557,7 +294607,7 @@
   "legacyPackages.x86_64-linux.python314Packages.aioairzone": {
     "description": "Module to control AirZone devices",
     "pname": "python3.14-aioairzone",
-    "version": "1.2.1"
+    "version": "1.2.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.aioairzone-cloud": {
     "description": "Library to control Airzone via Cloud API",
@@ -294872,17 +294922,17 @@
   "legacyPackages.x86_64-linux.python314Packages.aiohomematic": {
     "description": "Module to interact with HomeMatic devices",
     "pname": "python3.14-aiohomematic",
-    "version": "2026.11.11"
+    "version": "2026.12.12"
   },
   "legacyPackages.x86_64-linux.python314Packages.aiohomematic-config": {
     "description": "Presentation-layer library for Homematic device configuration UI",
     "pname": "python3.14-aiohomematic-config",
-    "version": "2026.11.1"
+    "version": "2026.12.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.aiohomematic-test-support": {
     "description": "Support-only package for AioHomematic (tests/dev)",
     "pname": "python3.14-aiohomematic-test-support",
-    "version": "2026.11.11"
+    "version": "2026.12.12"
   },
   "legacyPackages.x86_64-linux.python314Packages.aiohortos": {
     "description": "Async client for the Ridder HortOS Automation API",
@@ -294892,7 +294942,7 @@
   "legacyPackages.x86_64-linux.python314Packages.aiohpprinter": {
     "description": "Python library to get information from HP printers",
     "pname": "python3.14-aiohpprinter",
-    "version": "3.9.1"
+    "version": "3.11.1"
   },
   "legacyPackages.x86_64-linux.python314Packages.aiohttp": {
     "description": "Asynchronous HTTP Client/Server for Python and asyncio",
@@ -294922,7 +294972,7 @@
   "legacyPackages.x86_64-linux.python314Packages.aiohttp-client-cache": {
     "description": "Async persistent cache for aiohttp requests",
     "pname": "python3.14-aiohttp-client-cache",
-    "version": "0.15.0"
+    "version": "0.15.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.aiohttp-cors": {
     "description": "CORS support for aiohttp",
@@ -295782,7 +295832,7 @@
   "legacyPackages.x86_64-linux.python314Packages.alexapy": {
     "description": "Python Package for controlling Alexa devices (echo dot, etc) programmatically",
     "pname": "python3.14-alexapy",
-    "version": "1.40.1"
+    "version": "1.40.3"
   },
   "legacyPackages.x86_64-linux.python314Packages.algebraic-data-types": {
     "description": "Algebraic data types for Python",
@@ -298792,12 +298842,12 @@
   "legacyPackages.x86_64-linux.python314Packages.awkward": {
     "description": "Manipulate JSON-like data with NumPy-like idioms",
     "pname": "python3.14-awkward",
-    "version": "2.15.1"
+    "version": "2.16.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.awkward-cpp": {
     "description": "CPU kernels and compiled extensions for Awkward Array",
     "pname": "python3.14-awkward-cpp",
-    "version": "59"
+    "version": "60"
   },
   "legacyPackages.x86_64-linux.python314Packages.awkward-pandas": {
     "description": "Awkward Array Pandas Extension",
@@ -300727,7 +300777,7 @@
   "legacyPackages.x86_64-linux.python314Packages.bluetti-modbus": {
     "description": "Unofficial library for basic communication to BLUETTI Power Stations via Modbus",
     "pname": "python3.14-bluetti-modbus",
-    "version": "0.79.0"
+    "version": "0.81.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.bluezero": {
     "description": "A simple Python interface to Bluez",
@@ -303647,7 +303697,7 @@
   "legacyPackages.x86_64-linux.python314Packages.cramjam": {
     "description": "Thin Python bindings to de/compression algorithms in Rust",
     "pname": "python3.14-cramjam",
-    "version": "2.15.0"
+    "version": "2.15.1"
   },
   "legacyPackages.x86_64-linux.python314Packages.crashtest": {
     "description": "Manage Python errors with ease",
@@ -304337,7 +304387,7 @@
   "legacyPackages.x86_64-linux.python314Packages.dartsim": {
     "description": "DART: Dynamic Animation and Robotics Toolkit",
     "pname": "dartsim",
-    "version": "6.20.4"
+    "version": "6.20.6"
   },
   "legacyPackages.x86_64-linux.python314Packages.dasbus": {
     "description": "DBus library in Python3",
@@ -305386,7 +305436,7 @@
   },
   "legacyPackages.x86_64-linux.python314Packages.discogs-client": {
     "description": "Unofficial Python API client for Discogs",
-    "pname": "python3.14-discogs-client",
+    "pname": "python3.14-python3-discogs-client",
     "version": "2.10"
   },
   "legacyPackages.x86_64-linux.python314Packages.discord-webhook": {
@@ -305812,7 +305862,7 @@
   "legacyPackages.x86_64-linux.python314Packages.django-choices-field": {
     "description": "Django field that set/get django's new TextChoices/IntegerChoices enum",
     "pname": "python3.14-django-choices-field",
-    "version": "4.0.0"
+    "version": "5.0.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.django-ckeditor": {
     "description": "Django admin CKEditor integration",
@@ -311347,7 +311397,7 @@
   "legacyPackages.x86_64-linux.python314Packages.gherkin-official": {
     "description": "Parser and compiler for the Gherkin language",
     "pname": "python3.14-gherkin-official",
-    "version": "43.1.1"
+    "version": "43.1.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.ghmap": {
     "description": "A Python tool for mapping GitHub events to contributor activities",
@@ -312282,7 +312332,7 @@
   "legacyPackages.x86_64-linux.python314Packages.graph-tool": {
     "description": "Python module for manipulation and statistical analysis of graphs",
     "pname": "python3.14-graph-tool",
-    "version": "3.9"
+    "version": "4.6"
   },
   "legacyPackages.x86_64-linux.python314Packages.graphemeu": {
     "description": "Python package for grapheme aware string handling",
@@ -312752,7 +312802,7 @@
   "legacyPackages.x86_64-linux.python314Packages.ha-garmin": {
     "description": "Python client for Garmin Connect API, designed for Home Assistant integration",
     "pname": "python3.14-ha-garmin",
-    "version": "0.1.55"
+    "version": "0.2.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.ha-iotawattpy": {
     "description": "Python library for the IoTaWatt Energy device",
@@ -313372,7 +313422,7 @@
   "legacyPackages.x86_64-linux.python314Packages.histoprint": {
     "description": "Pretty print histograms to the console",
     "pname": "python3.14-histoprint",
-    "version": "2.7.1"
+    "version": "2.7.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.hive-metastore-client": {
     "description": "Client for connecting and running DDLs on hive metastore",
@@ -317557,7 +317607,7 @@
   "legacyPackages.x86_64-linux.python314Packages.kiosker-python-api": {
     "description": "Python wrapper for the Kiosker API",
     "pname": "python3.14-kiosker-python-api",
-    "version": "1.2.9"
+    "version": "1.3.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.kiss-headers": {
     "description": "Python package for HTTP/1.1 style headers",
@@ -318742,7 +318792,7 @@
   "legacyPackages.x86_64-linux.python314Packages.libxc": {
     "description": "Library of exchange-correlation functionals for density-functional theory",
     "pname": "python3.14-pylibxc",
-    "version": "7.2.1"
+    "version": "7.2.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.libxml2": {
     "description": "XML parsing library for C",
@@ -318927,7 +318977,7 @@
   "legacyPackages.x86_64-linux.python314Packages.linear-operator": {
     "description": "LinearOperator implementation to wrap the numerical nuts and bolts of GPyTorch",
     "pname": "python3.14-linear-operator",
-    "version": "0.6.1"
+    "version": "0.6.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.linearmodels": {
     "description": "Models for panel data, system regression, instrumental variables and asset pricing",
@@ -319849,9 +319899,14 @@
     "pname": "python3.14-lpips",
     "version": "0.1.4"
   },
+  "legacyPackages.x86_64-linux.python314Packages.lrcalc": {
+    "description": "Littlewood-Richardson Calculator bindings",
+    "pname": "python3.14-lrcalc",
+    "version": "2.1"
+  },
   "legacyPackages.x86_64-linux.python314Packages.lrcalc-python": {
     "description": "Littlewood-Richardson Calculator bindings",
-    "pname": "python3.14-lrcalc-python",
+    "pname": "python3.14-lrcalc",
     "version": "2.1"
   },
   "legacyPackages.x86_64-linux.python314Packages.lrclibapi": {
@@ -325077,7 +325132,7 @@
   "legacyPackages.x86_64-linux.python314Packages.niapy": {
     "description": "Micro framework for building nature-inspired algorithms",
     "pname": "python3.14-niapy",
-    "version": "2.7.1"
+    "version": "2.8.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.nibabel": {
     "description": "Access a multitude of neuroimaging data formats",
@@ -325337,7 +325392,7 @@
   "legacyPackages.x86_64-linux.python314Packages.nomadnet": {
     "description": "Off-grid, resilient mesh communication",
     "pname": "python3.14-nomadnet",
-    "version": "1.5.1"
+    "version": "1.5.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.nominal": {
     "description": "Automate Nominal workflows in Python",
@@ -325737,12 +325792,12 @@
   "legacyPackages.x86_64-linux.python314Packages.nvidia-ml-py": {
     "description": "Python Bindings for the NVIDIA Management Library",
     "pname": "python3.14-nvidia-ml-py",
-    "version": "13.615.71"
+    "version": "13.620.70"
   },
   "legacyPackages.x86_64-linux.python314Packages.nvidia-modelopt": {
     "description": "Library of model optimization techniques such as quantization, pruning, distillation and speculative decoding",
     "pname": "python3.14-nvidia-modelopt",
-    "version": "0.48.0"
+    "version": "0.49.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.nvidia-resiliency-ext": {
     "description": "Python package for framework developers and users to implement fault-tolerant features",
@@ -325822,7 +325877,7 @@
   "legacyPackages.x86_64-linux.python314Packages.objexplore": {
     "description": "Terminal UI to interactively inspect and explore Python objects",
     "pname": "python3.14-objexplore",
-    "version": "1.6.2"
+    "version": "1.7.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.objgraph": {
     "description": "Draws Python object reference graphs with graphviz",
@@ -325897,7 +325952,7 @@
   "legacyPackages.x86_64-linux.python314Packages.ocrmypdf": {
     "description": "Adds an OCR text layer to scanned PDF files, allowing them to be searched",
     "pname": "python3.14-ocrmypdf",
-    "version": "17.15.1"
+    "version": "17.16.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.od": {
     "description": "Shorthand syntax for building OrderedDicts",
@@ -326367,12 +326422,12 @@
   "legacyPackages.x86_64-linux.python314Packages.openccu-data": {
     "description": "Extract and distribute Homematic CCU/OpenCCU configuration metadata",
     "pname": "python3.14-openccu-data",
-    "version": "2026.9.1"
+    "version": "2026.12.8"
   },
   "legacyPackages.x86_64-linux.python314Packages.openccu-loom-client": {
     "description": "Async Python REST + WebSocket client for the openccu-loom daemon",
     "pname": "python3.14-openccu-loom-client",
-    "version": "2026.11.15"
+    "version": "2026.12.13"
   },
   "legacyPackages.x86_64-linux.python314Packages.opencensus": {
     "description": "Stats collection and distributed tracing framework",
@@ -326417,7 +326472,7 @@
   "legacyPackages.x86_64-linux.python314Packages.opendal": {
     "description": "native Python binding for Apache OpenDAL",
     "pname": "python3.14-opendal",
-    "version": "0.47.12"
+    "version": "0.48.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.openerz-api": {
     "description": "Python module to interact with the OpenERZ API",
@@ -327227,7 +327282,7 @@
   "legacyPackages.x86_64-linux.python314Packages.ourgroceries": {
     "description": "Unofficial Python Wrapper for Our Groceries",
     "pname": "python3.14-ourgroceries",
-    "version": "1.7.0"
+    "version": "1.7.1"
   },
   "legacyPackages.x86_64-linux.python314Packages.ouster-sdk": {
     "description": "Python SDK and command-line tools for Ouster lidar sensors",
@@ -327287,7 +327342,7 @@
   "legacyPackages.x86_64-linux.python314Packages.ovoenergy": {
     "description": "Python client for getting data from OVO's API",
     "pname": "python3.14-ovoenergy",
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "legacyPackages.x86_64-linux.python314Packages.owlrl": {
     "description": "Implementation of the OWL2 RL Profile",
@@ -328972,7 +329027,7 @@
   "legacyPackages.x86_64-linux.python314Packages.plugwise": {
     "description": "Python module for Plugwise Smiles, Stretch and USB stick",
     "pname": "python3.14-plugwise",
-    "version": "1.17.1"
+    "version": "1.17.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.plum-dispatch": {
     "description": "Multiple dispatch in Python",
@@ -331072,7 +331127,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pycfmodel": {
     "description": "Model for Cloud Formation scripts",
     "pname": "python3.14-pycfmodel",
-    "version": "2.1.5"
+    "version": "2.1.6"
   },
   "legacyPackages.x86_64-linux.python314Packages.pychannels": {
     "description": "Python library for interacting with the Channels app",
@@ -331437,7 +331492,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pydantic-xml": {
     "description": "Python xml for humans",
     "pname": "python3.14-pydantic-xml",
-    "version": "2.22.0"
+    "version": "2.23.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.pydantic-zarr": {
     "description": "Pydantic models for Zarr",
@@ -331907,7 +331962,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pyexploitdb": {
     "description": "Library to fetch the most recent exploit-database",
     "pname": "python3.14-pyexploitdb",
-    "version": "0.3.57"
+    "version": "0.3.58"
   },
   "legacyPackages.x86_64-linux.python314Packages.pyezvizapi": {
     "description": "Python interface for Ezviz cameras",
@@ -334237,7 +334292,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pyprobables": {
     "description": "Probabilistic data structures",
     "pname": "python3.14-pyprobables",
-    "version": "0.7.1"
+    "version": "0.7.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.pyprobeplus": {
     "description": "Generic library to interact with a Probe Plus BLE device",
@@ -334957,7 +335012,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pysigma-backend-insightidr": {
     "description": "Library to support the Rapid7 InsightIDR backend for pySigma",
     "pname": "python3.14-pysigma-backend-insightidr",
-    "version": "0.2.4"
+    "version": "0.3.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.pysigma-backend-loki": {
     "description": "Library to support the loki backend for pySigma",
@@ -334977,7 +335032,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pysigma-backend-splunk": {
     "description": "Library to support Splunk for pySigma",
     "pname": "python3.14-pysigma-backend-splunk",
-    "version": "3.1.0"
+    "version": "3.3.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.pysigma-backend-sqlite": {
     "description": "Library to support sqlite for pySigma",
@@ -336227,7 +336282,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pytest-testinfra": {
     "description": "Pytest plugin for testing your infrastructure",
     "pname": "python3.14-pytest-testinfra",
-    "version": "10.2.2"
+    "version": "11.0.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.pytest-testmon": {
     "description": "Pytest plug-in which automatically selects and re-executes only tests affected by recent changes",
@@ -337497,7 +337552,7 @@
   "legacyPackages.x86_64-linux.python314Packages.python-tado": {
     "description": "Python binding for Tado web API",
     "pname": "python3.14-python-tado",
-    "version": "0.18.16"
+    "version": "0.18.18"
   },
   "legacyPackages.x86_64-linux.python314Packages.python-tds": {
     "description": "Python DBAPI driver for MSSQL using pure Python TDS (Tabular Data Stream) protocol implementation",
@@ -337947,7 +338002,7 @@
   "legacyPackages.x86_64-linux.python314Packages.pytouchline-extended": {
     "description": "Roth Touchline interface library",
     "pname": "python3.14-pytouchline-extended",
-    "version": "1.4.1"
+    "version": "1.5.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.pytouchlinesl": {
     "description": "Python API client for Roth's TouchlineSL API",
@@ -339437,7 +339492,7 @@
   "legacyPackages.x86_64-linux.python314Packages.rendercanvas": {
     "description": "One canvas API, multiple backends",
     "pname": "python3.14-rendercanvas",
-    "version": "2.7.2"
+    "version": "3.1.2"
   },
   "legacyPackages.x86_64-linux.python314Packages.rendercv-fonts": {
     "description": "Python package with some fonts for the rendercv package",
@@ -341987,7 +342042,7 @@
   "legacyPackages.x86_64-linux.python314Packages.simp-sexp": {
     "description": "Simple S-expression parser",
     "pname": "python3.14-simp-sexp",
-    "version": "0.3.2"
+    "version": "0.3.3"
   },
   "legacyPackages.x86_64-linux.python314Packages.simpful": {
     "description": "Library for fuzzy logic",
@@ -343647,7 +343702,7 @@
   "legacyPackages.x86_64-linux.python314Packages.spotipyfree": {
     "description": "Spotipy-compatible wrapper using SpotAPI",
     "pname": "python3.14-spotipyfree",
-    "version": "1.9.15"
+    "version": "1.9.16"
   },
   "legacyPackages.x86_64-linux.python314Packages.spsdk": {
     "description": "NXP Secure Provisioning SDK",
@@ -344137,7 +344192,7 @@
   "legacyPackages.x86_64-linux.python314Packages.starlette-admin": {
     "description": "Fast, beautiful and extensible administrative interface framework for Starlette & FastApi applications",
     "pname": "python3.14-starlette-admin",
-    "version": "1.0.4"
+    "version": "1.0.5"
   },
   "legacyPackages.x86_64-linux.python314Packages.starlette-compress": {
     "description": "Compression middleware for Starlette - supporting ZStd, Brotli, and GZip",
@@ -345377,7 +345432,7 @@
   "legacyPackages.x86_64-linux.python314Packages.tencentcloud-sdk-python": {
     "description": "Tencent Cloud API 3.0 SDK for Python",
     "pname": "python3.14-tencentcloud-sdk-python",
-    "version": "3.1.232"
+    "version": "3.1.234"
   },
   "legacyPackages.x86_64-linux.python314Packages.tendo": {
     "description": "Adds basic functionality that is not provided by Python",
@@ -348577,7 +348632,7 @@
   "legacyPackages.x86_64-linux.python314Packages.trimesh": {
     "description": "Python library for loading and using triangular meshes",
     "pname": "python3.14-trimesh",
-    "version": "5.2.2"
+    "version": "5.2.6"
   },
   "legacyPackages.x86_64-linux.python314Packages.trino": {
     "description": "Client for the Trino distributed SQL Engine",
@@ -350887,7 +350942,7 @@
   "legacyPackages.x86_64-linux.python314Packages.types-colorama": {
     "description": "Typing stubs for colorama",
     "pname": "python3.14-types-colorama",
-    "version": "0.4.15.20260508"
+    "version": "0.4.15.20261216"
   },
   "legacyPackages.x86_64-linux.python314Packages.types-dataclasses": {
     "description": "Typing stubs for dataclasses",
@@ -351012,7 +351067,7 @@
   "legacyPackages.x86_64-linux.python314Packages.types-pyasn1": {
     "description": "Typing stubs for pyasn1",
     "pname": "python3.14-types-pyasn1",
-    "version": "0.6.0.20261113"
+    "version": "0.6.0.20261220"
   },
   "legacyPackages.x86_64-linux.python314Packages.types-pyopenssl": {
     "description": "Typing stubs for pyopenssl",
@@ -351177,7 +351232,7 @@
   "legacyPackages.x86_64-linux.python314Packages.ua-generator": {
     "description": "Random user-agent generator",
     "pname": "python3.14-ua-generator",
-    "version": "2.1.10"
+    "version": "2.1.11"
   },
   "legacyPackages.x86_64-linux.python314Packages.ua-parser": {
     "description": "Python implementation of the UA Parser",
@@ -353017,7 +353072,7 @@
   "legacyPackages.x86_64-linux.python314Packages.wgpu": {
     "description": "WebGPU for Python",
     "pname": "python3.14-wgpu",
-    "version": "0.32.0"
+    "version": "0.33.0"
   },
   "legacyPackages.x86_64-linux.python314Packages.whatthepatch": {
     "description": "Python library for both parsing and applying patch files",
@@ -353617,7 +353672,7 @@
   "legacyPackages.x86_64-linux.python314Packages.xlsx2csv": {
     "description": "Convert xlsx to csv",
     "pname": "python3.14-xlsx2csv",
-    "version": "0.8.7"
+    "version": "0.8.8"
   },
   "legacyPackages.x86_64-linux.python314Packages.xlsxwriter": {
     "description": "Module for creating Excel XLSX files",
@@ -354987,7 +355042,7 @@
   "legacyPackages.x86_64-linux.python315Packages.aioairzone": {
     "description": "Module to control AirZone devices",
     "pname": "python3.15-aioairzone",
-    "version": "1.2.1"
+    "version": "1.2.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.aioairzone-cloud": {
     "description": "Library to control Airzone via Cloud API",
@@ -355302,17 +355357,17 @@
   "legacyPackages.x86_64-linux.python315Packages.aiohomematic": {
     "description": "Module to interact with HomeMatic devices",
     "pname": "python3.15-aiohomematic",
-    "version": "2026.11.11"
+    "version": "2026.12.12"
   },
   "legacyPackages.x86_64-linux.python315Packages.aiohomematic-config": {
     "description": "Presentation-layer library for Homematic device configuration UI",
     "pname": "python3.15-aiohomematic-config",
-    "version": "2026.11.1"
+    "version": "2026.12.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.aiohomematic-test-support": {
     "description": "Support-only package for AioHomematic (tests/dev)",
     "pname": "python3.15-aiohomematic-test-support",
-    "version": "2026.11.11"
+    "version": "2026.12.12"
   },
   "legacyPackages.x86_64-linux.python315Packages.aiohortos": {
     "description": "Async client for the Ridder HortOS Automation API",
@@ -355322,7 +355377,7 @@
   "legacyPackages.x86_64-linux.python315Packages.aiohpprinter": {
     "description": "Python library to get information from HP printers",
     "pname": "python3.15-aiohpprinter",
-    "version": "3.9.1"
+    "version": "3.11.1"
   },
   "legacyPackages.x86_64-linux.python315Packages.aiohttp": {
     "description": "Asynchronous HTTP Client/Server for Python and asyncio",
@@ -355352,7 +355407,7 @@
   "legacyPackages.x86_64-linux.python315Packages.aiohttp-client-cache": {
     "description": "Async persistent cache for aiohttp requests",
     "pname": "python3.15-aiohttp-client-cache",
-    "version": "0.15.0"
+    "version": "0.15.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.aiohttp-cors": {
     "description": "CORS support for aiohttp",
@@ -356212,7 +356267,7 @@
   "legacyPackages.x86_64-linux.python315Packages.alexapy": {
     "description": "Python Package for controlling Alexa devices (echo dot, etc) programmatically",
     "pname": "python3.15-alexapy",
-    "version": "1.40.1"
+    "version": "1.40.3"
   },
   "legacyPackages.x86_64-linux.python315Packages.algebraic-data-types": {
     "description": "Algebraic data types for Python",
@@ -359222,12 +359277,12 @@
   "legacyPackages.x86_64-linux.python315Packages.awkward": {
     "description": "Manipulate JSON-like data with NumPy-like idioms",
     "pname": "python3.15-awkward",
-    "version": "2.15.1"
+    "version": "2.16.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.awkward-cpp": {
     "description": "CPU kernels and compiled extensions for Awkward Array",
     "pname": "python3.15-awkward-cpp",
-    "version": "59"
+    "version": "60"
   },
   "legacyPackages.x86_64-linux.python315Packages.awkward-pandas": {
     "description": "Awkward Array Pandas Extension",
@@ -361157,7 +361212,7 @@
   "legacyPackages.x86_64-linux.python315Packages.bluetti-modbus": {
     "description": "Unofficial library for basic communication to BLUETTI Power Stations via Modbus",
     "pname": "python3.15-bluetti-modbus",
-    "version": "0.79.0"
+    "version": "0.81.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.bluezero": {
     "description": "A simple Python interface to Bluez",
@@ -364077,7 +364132,7 @@
   "legacyPackages.x86_64-linux.python315Packages.cramjam": {
     "description": "Thin Python bindings to de/compression algorithms in Rust",
     "pname": "python3.15-cramjam",
-    "version": "2.15.0"
+    "version": "2.15.1"
   },
   "legacyPackages.x86_64-linux.python315Packages.crashtest": {
     "description": "Manage Python errors with ease",
@@ -364767,7 +364822,7 @@
   "legacyPackages.x86_64-linux.python315Packages.dartsim": {
     "description": "DART: Dynamic Animation and Robotics Toolkit",
     "pname": "dartsim",
-    "version": "6.20.4"
+    "version": "6.20.6"
   },
   "legacyPackages.x86_64-linux.python315Packages.dasbus": {
     "description": "DBus library in Python3",
@@ -365816,7 +365871,7 @@
   },
   "legacyPackages.x86_64-linux.python315Packages.discogs-client": {
     "description": "Unofficial Python API client for Discogs",
-    "pname": "python3.15-discogs-client",
+    "pname": "python3.15-python3-discogs-client",
     "version": "2.10"
   },
   "legacyPackages.x86_64-linux.python315Packages.discord-webhook": {
@@ -366242,7 +366297,7 @@
   "legacyPackages.x86_64-linux.python315Packages.django-choices-field": {
     "description": "Django field that set/get django's new TextChoices/IntegerChoices enum",
     "pname": "python3.15-django-choices-field",
-    "version": "4.0.0"
+    "version": "5.0.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.django-ckeditor": {
     "description": "Django admin CKEditor integration",
@@ -371777,7 +371832,7 @@
   "legacyPackages.x86_64-linux.python315Packages.gherkin-official": {
     "description": "Parser and compiler for the Gherkin language",
     "pname": "python3.15-gherkin-official",
-    "version": "43.1.1"
+    "version": "43.1.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.ghmap": {
     "description": "A Python tool for mapping GitHub events to contributor activities",
@@ -372712,7 +372767,7 @@
   "legacyPackages.x86_64-linux.python315Packages.graph-tool": {
     "description": "Python module for manipulation and statistical analysis of graphs",
     "pname": "python3.15-graph-tool",
-    "version": "3.9"
+    "version": "4.6"
   },
   "legacyPackages.x86_64-linux.python315Packages.graphemeu": {
     "description": "Python package for grapheme aware string handling",
@@ -373182,7 +373237,7 @@
   "legacyPackages.x86_64-linux.python315Packages.ha-garmin": {
     "description": "Python client for Garmin Connect API, designed for Home Assistant integration",
     "pname": "python3.15-ha-garmin",
-    "version": "0.1.55"
+    "version": "0.2.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.ha-iotawattpy": {
     "description": "Python library for the IoTaWatt Energy device",
@@ -373802,7 +373857,7 @@
   "legacyPackages.x86_64-linux.python315Packages.histoprint": {
     "description": "Pretty print histograms to the console",
     "pname": "python3.15-histoprint",
-    "version": "2.7.1"
+    "version": "2.7.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.hive-metastore-client": {
     "description": "Client for connecting and running DDLs on hive metastore",
@@ -377987,7 +378042,7 @@
   "legacyPackages.x86_64-linux.python315Packages.kiosker-python-api": {
     "description": "Python wrapper for the Kiosker API",
     "pname": "python3.15-kiosker-python-api",
-    "version": "1.2.9"
+    "version": "1.3.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.kiss-headers": {
     "description": "Python package for HTTP/1.1 style headers",
@@ -379172,7 +379227,7 @@
   "legacyPackages.x86_64-linux.python315Packages.libxc": {
     "description": "Library of exchange-correlation functionals for density-functional theory",
     "pname": "python3.15-pylibxc",
-    "version": "7.2.1"
+    "version": "7.2.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.libxml2": {
     "description": "XML parsing library for C",
@@ -379357,7 +379412,7 @@
   "legacyPackages.x86_64-linux.python315Packages.linear-operator": {
     "description": "LinearOperator implementation to wrap the numerical nuts and bolts of GPyTorch",
     "pname": "python3.15-linear-operator",
-    "version": "0.6.1"
+    "version": "0.6.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.linearmodels": {
     "description": "Models for panel data, system regression, instrumental variables and asset pricing",
@@ -380279,9 +380334,14 @@
     "pname": "python3.15-lpips",
     "version": "0.1.4"
   },
+  "legacyPackages.x86_64-linux.python315Packages.lrcalc": {
+    "description": "Littlewood-Richardson Calculator bindings",
+    "pname": "python3.15-lrcalc",
+    "version": "2.1"
+  },
   "legacyPackages.x86_64-linux.python315Packages.lrcalc-python": {
     "description": "Littlewood-Richardson Calculator bindings",
-    "pname": "python3.15-lrcalc-python",
+    "pname": "python3.15-lrcalc",
     "version": "2.1"
   },
   "legacyPackages.x86_64-linux.python315Packages.lrclibapi": {
@@ -385507,7 +385567,7 @@
   "legacyPackages.x86_64-linux.python315Packages.niapy": {
     "description": "Micro framework for building nature-inspired algorithms",
     "pname": "python3.15-niapy",
-    "version": "2.7.1"
+    "version": "2.8.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.nibabel": {
     "description": "Access a multitude of neuroimaging data formats",
@@ -385767,7 +385827,7 @@
   "legacyPackages.x86_64-linux.python315Packages.nomadnet": {
     "description": "Off-grid, resilient mesh communication",
     "pname": "python3.15-nomadnet",
-    "version": "1.5.1"
+    "version": "1.5.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.nominal": {
     "description": "Automate Nominal workflows in Python",
@@ -386167,12 +386227,12 @@
   "legacyPackages.x86_64-linux.python315Packages.nvidia-ml-py": {
     "description": "Python Bindings for the NVIDIA Management Library",
     "pname": "python3.15-nvidia-ml-py",
-    "version": "13.615.71"
+    "version": "13.620.70"
   },
   "legacyPackages.x86_64-linux.python315Packages.nvidia-modelopt": {
     "description": "Library of model optimization techniques such as quantization, pruning, distillation and speculative decoding",
     "pname": "python3.15-nvidia-modelopt",
-    "version": "0.48.0"
+    "version": "0.49.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.nvidia-resiliency-ext": {
     "description": "Python package for framework developers and users to implement fault-tolerant features",
@@ -386252,7 +386312,7 @@
   "legacyPackages.x86_64-linux.python315Packages.objexplore": {
     "description": "Terminal UI to interactively inspect and explore Python objects",
     "pname": "python3.15-objexplore",
-    "version": "1.6.2"
+    "version": "1.7.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.objgraph": {
     "description": "Draws Python object reference graphs with graphviz",
@@ -386327,7 +386387,7 @@
   "legacyPackages.x86_64-linux.python315Packages.ocrmypdf": {
     "description": "Adds an OCR text layer to scanned PDF files, allowing them to be searched",
     "pname": "python3.15-ocrmypdf",
-    "version": "17.15.1"
+    "version": "17.16.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.od": {
     "description": "Shorthand syntax for building OrderedDicts",
@@ -386797,12 +386857,12 @@
   "legacyPackages.x86_64-linux.python315Packages.openccu-data": {
     "description": "Extract and distribute Homematic CCU/OpenCCU configuration metadata",
     "pname": "python3.15-openccu-data",
-    "version": "2026.9.1"
+    "version": "2026.12.8"
   },
   "legacyPackages.x86_64-linux.python315Packages.openccu-loom-client": {
     "description": "Async Python REST + WebSocket client for the openccu-loom daemon",
     "pname": "python3.15-openccu-loom-client",
-    "version": "2026.11.15"
+    "version": "2026.12.13"
   },
   "legacyPackages.x86_64-linux.python315Packages.opencensus": {
     "description": "Stats collection and distributed tracing framework",
@@ -386847,7 +386907,7 @@
   "legacyPackages.x86_64-linux.python315Packages.opendal": {
     "description": "native Python binding for Apache OpenDAL",
     "pname": "python3.15-opendal",
-    "version": "0.47.12"
+    "version": "0.48.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.openerz-api": {
     "description": "Python module to interact with the OpenERZ API",
@@ -387657,7 +387717,7 @@
   "legacyPackages.x86_64-linux.python315Packages.ourgroceries": {
     "description": "Unofficial Python Wrapper for Our Groceries",
     "pname": "python3.15-ourgroceries",
-    "version": "1.7.0"
+    "version": "1.7.1"
   },
   "legacyPackages.x86_64-linux.python315Packages.ouster-sdk": {
     "description": "Python SDK and command-line tools for Ouster lidar sensors",
@@ -387717,7 +387777,7 @@
   "legacyPackages.x86_64-linux.python315Packages.ovoenergy": {
     "description": "Python client for getting data from OVO's API",
     "pname": "python3.15-ovoenergy",
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "legacyPackages.x86_64-linux.python315Packages.owlrl": {
     "description": "Implementation of the OWL2 RL Profile",
@@ -389402,7 +389462,7 @@
   "legacyPackages.x86_64-linux.python315Packages.plugwise": {
     "description": "Python module for Plugwise Smiles, Stretch and USB stick",
     "pname": "python3.15-plugwise",
-    "version": "1.17.1"
+    "version": "1.17.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.plum-dispatch": {
     "description": "Multiple dispatch in Python",
@@ -391502,7 +391562,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pycfmodel": {
     "description": "Model for Cloud Formation scripts",
     "pname": "python3.15-pycfmodel",
-    "version": "2.1.5"
+    "version": "2.1.6"
   },
   "legacyPackages.x86_64-linux.python315Packages.pychannels": {
     "description": "Python library for interacting with the Channels app",
@@ -391867,7 +391927,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pydantic-xml": {
     "description": "Python xml for humans",
     "pname": "python3.15-pydantic-xml",
-    "version": "2.22.0"
+    "version": "2.23.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.pydantic-zarr": {
     "description": "Pydantic models for Zarr",
@@ -392337,7 +392397,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pyexploitdb": {
     "description": "Library to fetch the most recent exploit-database",
     "pname": "python3.15-pyexploitdb",
-    "version": "0.3.57"
+    "version": "0.3.58"
   },
   "legacyPackages.x86_64-linux.python315Packages.pyezvizapi": {
     "description": "Python interface for Ezviz cameras",
@@ -394667,7 +394727,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pyprobables": {
     "description": "Probabilistic data structures",
     "pname": "python3.15-pyprobables",
-    "version": "0.7.1"
+    "version": "0.7.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.pyprobeplus": {
     "description": "Generic library to interact with a Probe Plus BLE device",
@@ -395387,7 +395447,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pysigma-backend-insightidr": {
     "description": "Library to support the Rapid7 InsightIDR backend for pySigma",
     "pname": "python3.15-pysigma-backend-insightidr",
-    "version": "0.2.4"
+    "version": "0.3.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.pysigma-backend-loki": {
     "description": "Library to support the loki backend for pySigma",
@@ -395407,7 +395467,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pysigma-backend-splunk": {
     "description": "Library to support Splunk for pySigma",
     "pname": "python3.15-pysigma-backend-splunk",
-    "version": "3.1.0"
+    "version": "3.3.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.pysigma-backend-sqlite": {
     "description": "Library to support sqlite for pySigma",
@@ -396657,7 +396717,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pytest-testinfra": {
     "description": "Pytest plugin for testing your infrastructure",
     "pname": "python3.15-pytest-testinfra",
-    "version": "10.2.2"
+    "version": "11.0.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.pytest-testmon": {
     "description": "Pytest plug-in which automatically selects and re-executes only tests affected by recent changes",
@@ -397927,7 +397987,7 @@
   "legacyPackages.x86_64-linux.python315Packages.python-tado": {
     "description": "Python binding for Tado web API",
     "pname": "python3.15-python-tado",
-    "version": "0.18.16"
+    "version": "0.18.18"
   },
   "legacyPackages.x86_64-linux.python315Packages.python-tds": {
     "description": "Python DBAPI driver for MSSQL using pure Python TDS (Tabular Data Stream) protocol implementation",
@@ -398377,7 +398437,7 @@
   "legacyPackages.x86_64-linux.python315Packages.pytouchline-extended": {
     "description": "Roth Touchline interface library",
     "pname": "python3.15-pytouchline-extended",
-    "version": "1.4.1"
+    "version": "1.5.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.pytouchlinesl": {
     "description": "Python API client for Roth's TouchlineSL API",
@@ -399867,7 +399927,7 @@
   "legacyPackages.x86_64-linux.python315Packages.rendercanvas": {
     "description": "One canvas API, multiple backends",
     "pname": "python3.15-rendercanvas",
-    "version": "2.7.2"
+    "version": "3.1.2"
   },
   "legacyPackages.x86_64-linux.python315Packages.rendercv-fonts": {
     "description": "Python package with some fonts for the rendercv package",
@@ -402417,7 +402477,7 @@
   "legacyPackages.x86_64-linux.python315Packages.simp-sexp": {
     "description": "Simple S-expression parser",
     "pname": "python3.15-simp-sexp",
-    "version": "0.3.2"
+    "version": "0.3.3"
   },
   "legacyPackages.x86_64-linux.python315Packages.simpful": {
     "description": "Library for fuzzy logic",
@@ -404077,7 +404137,7 @@
   "legacyPackages.x86_64-linux.python315Packages.spotipyfree": {
     "description": "Spotipy-compatible wrapper using SpotAPI",
     "pname": "python3.15-spotipyfree",
-    "version": "1.9.15"
+    "version": "1.9.16"
   },
   "legacyPackages.x86_64-linux.python315Packages.spsdk": {
     "description": "NXP Secure Provisioning SDK",
@@ -404567,7 +404627,7 @@
   "legacyPackages.x86_64-linux.python315Packages.starlette-admin": {
     "description": "Fast, beautiful and extensible administrative interface framework for Starlette & FastApi applications",
     "pname": "python3.15-starlette-admin",
-    "version": "1.0.4"
+    "version": "1.0.5"
   },
   "legacyPackages.x86_64-linux.python315Packages.starlette-compress": {
     "description": "Compression middleware for Starlette - supporting ZStd, Brotli, and GZip",
@@ -405807,7 +405867,7 @@
   "legacyPackages.x86_64-linux.python315Packages.tencentcloud-sdk-python": {
     "description": "Tencent Cloud API 3.0 SDK for Python",
     "pname": "python3.15-tencentcloud-sdk-python",
-    "version": "3.1.232"
+    "version": "3.1.234"
   },
   "legacyPackages.x86_64-linux.python315Packages.tendo": {
     "description": "Adds basic functionality that is not provided by Python",
@@ -409007,7 +409067,7 @@
   "legacyPackages.x86_64-linux.python315Packages.trimesh": {
     "description": "Python library for loading and using triangular meshes",
     "pname": "python3.15-trimesh",
-    "version": "5.2.2"
+    "version": "5.2.6"
   },
   "legacyPackages.x86_64-linux.python315Packages.trino": {
     "description": "Client for the Trino distributed SQL Engine",
@@ -411317,7 +411377,7 @@
   "legacyPackages.x86_64-linux.python315Packages.types-colorama": {
     "description": "Typing stubs for colorama",
     "pname": "python3.15-types-colorama",
-    "version": "0.4.15.20260508"
+    "version": "0.4.15.20261216"
   },
   "legacyPackages.x86_64-linux.python315Packages.types-dataclasses": {
     "description": "Typing stubs for dataclasses",
@@ -411442,7 +411502,7 @@
   "legacyPackages.x86_64-linux.python315Packages.types-pyasn1": {
     "description": "Typing stubs for pyasn1",
     "pname": "python3.15-types-pyasn1",
-    "version": "0.6.0.20261113"
+    "version": "0.6.0.20261220"
   },
   "legacyPackages.x86_64-linux.python315Packages.types-pyopenssl": {
     "description": "Typing stubs for pyopenssl",
@@ -411607,7 +411667,7 @@
   "legacyPackages.x86_64-linux.python315Packages.ua-generator": {
     "description": "Random user-agent generator",
     "pname": "python3.15-ua-generator",
-    "version": "2.1.10"
+    "version": "2.1.11"
   },
   "legacyPackages.x86_64-linux.python315Packages.ua-parser": {
     "description": "Python implementation of the UA Parser",
@@ -413447,7 +413507,7 @@
   "legacyPackages.x86_64-linux.python315Packages.wgpu": {
     "description": "WebGPU for Python",
     "pname": "python3.15-wgpu",
-    "version": "0.32.0"
+    "version": "0.33.0"
   },
   "legacyPackages.x86_64-linux.python315Packages.whatthepatch": {
     "description": "Python library for both parsing and applying patch files",
@@ -414047,7 +414107,7 @@
   "legacyPackages.x86_64-linux.python315Packages.xlsx2csv": {
     "description": "Convert xlsx to csv",
     "pname": "python3.15-xlsx2csv",
-    "version": "0.8.7"
+    "version": "0.8.8"
   },
   "legacyPackages.x86_64-linux.python315Packages.xlsxwriter": {
     "description": "Module for creating Excel XLSX files",
@@ -415272,7 +415332,7 @@
   "legacyPackages.x86_64-linux.qdigidoc": {
     "description": "Qt-based UI for signing and verifying DigiDoc documents",
     "pname": "qdigidoc",
-    "version": "4.9.1"
+    "version": "4.11.2"
   },
   "legacyPackages.x86_64-linux.qdirstat": {
     "description": "Graphical disk usage analyzer",
@@ -415373,6 +415433,11 @@
     "description": "Generic and open source machine emulator and virtualizer",
     "pname": "qemu-xen",
     "version": "11.1.2"
+  },
+  "legacyPackages.x86_64-linux.qertain": {
+    "description": "Tool to check whether a TLS endpoint uses post-quantum key exchange",
+    "pname": "qertain",
+    "version": "0.2.0"
   },
   "legacyPackages.x86_64-linux.qgis": {
     "description": "Free and Open Source Geographic Information System",
@@ -415652,7 +415717,7 @@
   "legacyPackages.x86_64-linux.qovery-cli": {
     "description": "Qovery Command Line Interface",
     "pname": "qovery-cli",
-    "version": "1.190.0"
+    "version": "1.191.0"
   },
   "legacyPackages.x86_64-linux.qownnotes": {
     "description": "Plain-text file notepad and todo-list manager with markdown support and Nextcloud/ownCloud integration",
@@ -416952,7 +417017,7 @@
   "legacyPackages.x86_64-linux.quantlib": {
     "description": "Free/open-source library for quantitative finance",
     "pname": "quantlib",
-    "version": "1.44"
+    "version": "1.44.1"
   },
   "legacyPackages.x86_64-linux.quantomatic": {
     "description": "Piece of software for reasoning about monoidal theories; in particular, quantum information processing",
@@ -417492,7 +417557,7 @@
   "legacyPackages.x86_64-linux.radicle-artifact": {
     "description": "Secure artifact distribution for Radicle",
     "pname": "radicle-artifact",
-    "version": "0.24.0"
+    "version": "0.25.0"
   },
   "legacyPackages.x86_64-linux.radicle-ci-broker": {
     "description": "Radicle CI broker",
@@ -417502,7 +417567,7 @@
   "legacyPackages.x86_64-linux.radicle-desktop": {
     "description": "Radicle desktop app",
     "pname": "radicle-desktop",
-    "version": "0.20.0"
+    "version": "0.21.0"
   },
   "legacyPackages.x86_64-linux.radicle-explorer": {
     "description": "Web frontend for Radicle",
@@ -418287,7 +418352,7 @@
   "legacyPackages.x86_64-linux.rdpgw": {
     "description": "Remote Desktop Gateway",
     "pname": "rdpgw",
-    "version": "3.0.0"
+    "version": "3.2.1"
   },
   "legacyPackages.x86_64-linux.rdrview": {
     "description": "Command line tool to extract main content from a webpage",
@@ -418869,11 +418934,6 @@
     "pname": "redpanda-rpk",
     "version": "26.2.2"
   },
-  "legacyPackages.x86_64-linux.redshift": {
-    "description": "Screen color temperature manager",
-    "pname": "redshift",
-    "version": "1.12"
-  },
   "legacyPackages.x86_64-linux.redshift_jdbc": {
     "description": "JDBC 4.2 driver for Amazon Redshift allowing Java programs to connect to a Redshift database",
     "pname": "redshift-jdbc",
@@ -418897,7 +418957,7 @@
   "legacyPackages.x86_64-linux.redumper": {
     "description": "Low level CD dumper utility",
     "pname": "redumper",
-    "version": "779"
+    "version": "790"
   },
   "legacyPackages.x86_64-linux.redumper-gui": {
     "description": "GUI for the redumper optical disc dumper",
@@ -419272,17 +419332,17 @@
   "legacyPackages.x86_64-linux.renode-dts2repl": {
     "description": "Tool for converting device tree sources into Renode's .repl files",
     "pname": "renode-dts2repl",
-    "version": "0-unstable-2026-12-10"
+    "version": "0-unstable-2026-12-22"
   },
   "legacyPackages.x86_64-linux.renode-unstable": {
     "description": "Virtual development framework for complex embedded systems",
     "pname": "renode-unstable",
-    "version": "1.17.0-unstable-2026-10-12"
+    "version": "1.17.1-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.renode-unstable-bin": {
     "description": "Virtual development framework for complex embedded systems",
     "pname": "renode-unstable",
-    "version": "1.17.1+20261210gita821b3141"
+    "version": "1.17.1-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.renoise": {
     "description": "Modern tracker-based DAW",
@@ -420222,7 +420282,7 @@
   "legacyPackages.x86_64-linux.ripmime": {
     "description": "Attachment extractor for MIME messages",
     "pname": "ripmime",
-    "version": "1.4.1.0"
+    "version": "1.4.1.1"
   },
   "legacyPackages.x86_64-linux.rippkgs": {
     "description": "CLI for indexing and searching packages in Nix expressions",
@@ -429802,7 +429862,7 @@
   "legacyPackages.x86_64-linux.rust-parallel": {
     "description": "Rust shell tool to run commands in parallel with a similar interface to GNU parallel",
     "pname": "rust-parallel",
-    "version": "1.24.0"
+    "version": "1.25.1"
   },
   "legacyPackages.x86_64-linux.rust-petname": {
     "description": "Generate human readable random names",
@@ -430247,7 +430307,7 @@
   "legacyPackages.x86_64-linux.s-tui": {
     "description": "Stress-Terminal UI monitoring tool",
     "pname": "python3.14-s-tui",
-    "version": "1.5.0"
+    "version": "1.5.1"
   },
   "legacyPackages.x86_64-linux.s0ix-selftest-tool": {
     "description": "Tool for testing the S2idle path CPU Package C-state and S0ix failures",
@@ -430902,7 +430962,7 @@
   "legacyPackages.x86_64-linux.sauce-connect": {
     "description": "Secure tunneling app for executing tests securely when testing behind firewalls",
     "pname": "sauce-connect",
-    "version": "5.5.7"
+    "version": "5.5.8"
   },
   "legacyPackages.x86_64-linux.saucectl": {
     "description": "Command line interface for the Sauce Labs platform",
@@ -455207,7 +455267,7 @@
   "legacyPackages.x86_64-linux.screen": {
     "description": "Window manager that multiplexes a physical terminal",
     "pname": "screen",
-    "version": "5.0.3"
+    "version": "5.0.4"
   },
   "legacyPackages.x86_64-linux.screen-message": {
     "description": "Displays a short text fullscreen in an X11 window",
@@ -456227,7 +456287,7 @@
   "legacyPackages.x86_64-linux.serie": {
     "description": "Rich git commit graph in your terminal, like magic",
     "pname": "serie",
-    "version": "0.11.2"
+    "version": "0.11.3"
   },
   "legacyPackages.x86_64-linux.seriesoftubes": {
     "description": "Cartoon browser game about how the internet really works: lay fiber and subsea cables, peer at IXPs, bill on the 95th percentile and survive backhoes, sharks and route leaks on your way to Tier 1 ",
@@ -459072,7 +459132,7 @@
   "legacyPackages.x86_64-linux.sngrep": {
     "description": "Tool for displaying SIP calls message flows from terminal",
     "pname": "sngrep",
-    "version": "1.9.0"
+    "version": "1.10.0"
   },
   "legacyPackages.x86_64-linux.snicat": {
     "description": "TLS & SNI aware netcat",
@@ -459522,12 +459582,12 @@
   "legacyPackages.x86_64-linux.softmaker-office": {
     "description": "Office suite with a word processor, spreadsheet and presentation program",
     "pname": "softmaker-office",
-    "version": "2024.1234"
+    "version": "2026.1504"
   },
   "legacyPackages.x86_64-linux.softmaker-office-nx": {
     "description": "Office suite with a word processor, spreadsheet and presentation program",
     "pname": "softmaker-office-nx",
-    "version": "1234"
+    "version": "1504"
   },
   "legacyPackages.x86_64-linux.softnet": {
     "description": "Software networking with isolation for Tart",
@@ -460107,12 +460167,12 @@
   "legacyPackages.x86_64-linux.sox": {
     "description": "Another Swiss Army Knife of sound processing utilities",
     "pname": "sox",
-    "version": "14.8.1"
+    "version": "14.9.0.1"
   },
   "legacyPackages.x86_64-linux.sox_ng": {
     "description": "Another Swiss Army Knife of sound processing utilities",
     "pname": "sox",
-    "version": "14.8.1"
+    "version": "14.9.0.1"
   },
   "legacyPackages.x86_64-linux.soxr": {
     "description": "Audio resampling library",
@@ -460477,7 +460537,7 @@
   "legacyPackages.x86_64-linux.speedify": {
     "description": "Use multiple internet connections in parallel",
     "pname": "speedify",
-    "version": "17.3.0-12956"
+    "version": "17.4.0-12958"
   },
   "legacyPackages.x86_64-linux.speedread": {
     "description": "Simple terminal-based open source Spritz-alike",
@@ -460693,6 +460753,11 @@
     "description": "Formal verification tool for distributed software systems",
     "pname": "spin",
     "version": "6.5.2"
+  },
+  "legacyPackages.x86_64-linux.sping": {
+    "description": "Terminal-native real-time connectivity monitor with network context diagnostics",
+    "pname": "sping",
+    "version": "1.9.0"
   },
   "legacyPackages.x86_64-linux.spinshare": {
     "description": "Cross-platform custom chart client for Spin Rhythm XD",
@@ -464677,7 +464742,7 @@
   "legacyPackages.x86_64-linux.synapse-admin-etkecc": {
     "description": "Admin UI for Matrix servers, formerly Synapse Admin. Drop-in replacement with extended features, multi-backend support, and visual customization",
     "pname": "ketesa",
-    "version": "1.5.2"
+    "version": "1.5.3"
   },
   "legacyPackages.x86_64-linux.synapse-bt": {
     "description": "Flexible and fast BitTorrent daemon",
@@ -464932,7 +464997,7 @@
   "legacyPackages.x86_64-linux.system3-sdl2": {
     "description": "Implementation of AliceSoft's System 1-3 game engines",
     "pname": "system3-sdl2",
-    "version": "1.8.0"
+    "version": "1.9.0"
   },
   "legacyPackages.x86_64-linux.system76-firmware": {
     "description": "Tools for managing firmware updates for system76 devices",
@@ -465917,7 +465982,7 @@
   "legacyPackages.x86_64-linux.tbls": {
     "description": "Tool to generate documentation based on a database structure",
     "pname": "tbls",
-    "version": "1.97.0"
+    "version": "1.98.0"
   },
   "legacyPackages.x86_64-linux.tboot": {
     "description": "Pre-kernel/VMM module that uses Intel(R) TXT to perform a measured and verified launch of an OS kernel/VMM",
@@ -467167,7 +467232,7 @@
   "legacyPackages.x86_64-linux.termscp": {
     "description": "Terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB",
     "pname": "termscp",
-    "version": "1.2.2"
+    "version": "1.2.3"
   },
   "legacyPackages.x86_64-linux.termshark": {
     "description": "Terminal UI for wireshark-cli, inspired by Wireshark",
@@ -467332,7 +467397,7 @@
   "legacyPackages.x86_64-linux.terraform-providers.aiven_aiven": {
     "description": "",
     "pname": "terraform-provider-aiven",
-    "version": "4.68.0"
+    "version": "4.68.1"
   },
   "legacyPackages.x86_64-linux.terraform-providers.akamai_akamai": {
     "description": "",
@@ -467437,7 +467502,7 @@
   "legacyPackages.x86_64-linux.terraform-providers.clevercloud_clevercloud": {
     "description": "",
     "pname": "terraform-provider-clevercloud",
-    "version": "3.1.0"
+    "version": "3.2.0"
   },
   "legacyPackages.x86_64-linux.terraform-providers.cloudamqp_cloudamqp": {
     "description": "",
@@ -467782,7 +467847,7 @@
   "legacyPackages.x86_64-linux.terraform-providers.launchdarkly_launchdarkly": {
     "description": "",
     "pname": "terraform-provider-launchdarkly",
-    "version": "3.4.0"
+    "version": "3.5.0"
   },
   "legacyPackages.x86_64-linux.terraform-providers.linode_linode": {
     "description": "",
@@ -469551,8 +469616,8 @@
   },
   "legacyPackages.x86_64-linux.tests.fetchgit.dumb-http-signed-tag": {
     "description": "",
-    "pname": "dumb-http-signed-tag-source-salted",
-    "version": "96gyrir2as6m"
+    "pname": "dumb-http-signed-tag-source-salted-gs2kks6vf8s4",
+    "version": ""
   },
   "legacyPackages.x86_64-linux.tests.fetchgit.fetchTags": {
     "description": "",
@@ -478826,8 +478891,8 @@
   },
   "legacyPackages.x86_64-linux.tests.pnpm.pnpm-fixup-state-db": {
     "description": "",
-    "pname": "pnpm-fixup-state-db-test-salted",
-    "version": "50symzm7qdj8"
+    "pname": "pnpm-fixup-state-db-test-salted-vkz4dw9lx00y",
+    "version": ""
   },
   "legacyPackages.x86_64-linux.tests.pnpm.pnpm-workspaces.legacy": {
     "description": "",
@@ -478842,7 +478907,7 @@
   "legacyPackages.x86_64-linux.tests.pnpm.pnpm_11_v4": {
     "description": "",
     "pname": "nixpkgs-pnpm-integration-test",
-    "version": "11.27.0"
+    "version": "11.29.1"
   },
   "legacyPackages.x86_64-linux.tests.pnpm.pnpm_12_v4": {
     "description": "",
@@ -480402,7 +480467,7 @@
   "legacyPackages.x86_64-linux.tetrio-desktop": {
     "description": "Desktop client for TETR.IO, an online stacker game",
     "pname": "tetrio-desktop",
-    "version": "10"
+    "version": "11"
   },
   "legacyPackages.x86_64-linux.tetrio-plus": {
     "description": "Modified TETR.IO desktop app.asar with many customization tools",
@@ -504702,7 +504767,7 @@
   "legacyPackages.x86_64-linux.tgrep": {
     "description": "Trigram-indexed grep with a client/server architecture for fast regex search in large codebases locally",
     "pname": "tgrep",
-    "version": "1.3.2"
+    "version": "1.3.3"
   },
   "legacyPackages.x86_64-linux.tgswitch": {
     "description": "Command line tool to switch between different versions of terragrunt",
@@ -504857,7 +504922,7 @@
   "legacyPackages.x86_64-linux.thin-provisioning-tools": {
     "description": "Suite of tools for manipulating the metadata of the dm-thin device-mapper target",
     "pname": "thin-provisioning-tools",
-    "version": "1.3.4"
+    "version": "1.3.5"
   },
   "legacyPackages.x86_64-linux.thinkfan": {
     "description": "Simple, lightweight fan control program",
@@ -504912,7 +504977,7 @@
   "legacyPackages.x86_64-linux.throne": {
     "description": "Qt based cross-platform GUI proxy configuration manager",
     "pname": "throne",
-    "version": "1.4.6"
+    "version": "1.4.7"
   },
   "legacyPackages.x86_64-linux.thronectl": {
     "description": "Command line interface to remotely control Throne",
@@ -505222,7 +505287,7 @@
   "legacyPackages.x86_64-linux.tigerbeetle": {
     "description": "Financial accounting database designed to be distributed and fast",
     "pname": "tigerbeetle",
-    "version": "0.18.1"
+    "version": "0.18.2"
   },
   "legacyPackages.x86_64-linux.tigerjython": {
     "description": "Simple development environment for programming in Python",
@@ -505737,7 +505802,7 @@
   "legacyPackages.x86_64-linux.tirith": {
     "description": "Shell security tool that guards against homograph URL attacks, pipe-to-shell exploits, and other command-line threats before they execute",
     "pname": "tirith",
-    "version": "0.5.0"
+    "version": "0.5.1"
   },
   "legacyPackages.x86_64-linux.tiscamera": {
     "description": "Linux sources and UVC firmwares for The Imaging Source cameras",
@@ -506617,7 +506682,7 @@
   "legacyPackages.x86_64-linux.tombi": {
     "description": "TOML Formatter / Linter / Language Server",
     "pname": "tombi",
-    "version": "1.11.4"
+    "version": "1.12.6"
   },
   "legacyPackages.x86_64-linux.tombl": {
     "description": "Easily query TOML files from bash",
@@ -509377,7 +509442,7 @@
   "legacyPackages.x86_64-linux.trezor-suite": {
     "description": "Trezor Suite - Desktop App for managing crypto",
     "pname": "trezor-suite",
-    "version": "26.11.2"
+    "version": "26.12.1"
   },
   "legacyPackages.x86_64-linux.trezor-udev-rules": {
     "description": "Udev rules for Trezor",
@@ -510557,7 +510622,7 @@
   "legacyPackages.x86_64-linux.twitch-tui": {
     "description": "Twitch chat in the terminal",
     "pname": "twitch-tui",
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "legacyPackages.x86_64-linux.twitter-bootstrap": {
     "description": "Front-end framework for faster and easier web development",
@@ -544422,7 +544487,7 @@
   "legacyPackages.x86_64-linux.umple": {
     "description": "Model-oriented programming language and modelling tool for integrating UML constructs into high-level languages",
     "pname": "umple",
-    "version": "1.38.0"
+    "version": "1.38.1"
   },
   "legacyPackages.x86_64-linux.umple-lsp": {
     "description": "Umple language server",
@@ -544872,7 +544937,7 @@
   "legacyPackages.x86_64-linux.unityhub": {
     "description": "Official Unity3D app to download and manage Unity Projects and installations",
     "pname": "unityhub",
-    "version": "4.0.2"
+    "version": "4.0.4"
   },
   "legacyPackages.x86_64-linux.universal-android-debloater": {
     "description": "Graphical tool to debloat non-rooted Android devices",
@@ -545147,7 +545212,7 @@
   "legacyPackages.x86_64-linux.unordered_dense": {
     "description": "Fast & densely stored hashmap and hashset based on robin-hood backward shift deletion",
     "pname": "unordered_dense",
-    "version": "5.4.0"
+    "version": "5.5.0"
   },
   "legacyPackages.x86_64-linux.unp": {
     "description": "Command line tool for unpacking archives easily",
@@ -546092,7 +546157,7 @@
   "legacyPackages.x86_64-linux.uwsm": {
     "description": "Universal wayland session manager",
     "pname": "uwsm",
-    "version": "0.27.3"
+    "version": "0.28.0"
   },
   "legacyPackages.x86_64-linux.uwu-colors": {
     "description": "Simple LSP server made to display colors via textDocument/documentColor",
@@ -547467,7 +547532,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.LazyVim": {
     "description": "",
     "pname": "vimplugin-LazyVim",
-    "version": "16.0.3"
+    "version": "16.1.0"
   },
   "legacyPackages.x86_64-linux.vimPlugins.LeaderF": {
     "description": "",
@@ -547552,7 +547617,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.SchemaStore-nvim": {
     "description": "",
     "pname": "vimplugin-SchemaStore.nvim",
-    "version": "0-unstable-2026-12-18"
+    "version": "0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.vimPlugins.Shade-nvim": {
     "description": "",
@@ -547762,7 +547827,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.ale": {
     "description": "",
     "pname": "vimplugin-ale",
-    "version": "4.0.0-unstable-2026-12-20"
+    "version": "4.0.0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.vimPlugins.align": {
     "description": "",
@@ -547912,7 +547977,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.atlas-nvim": {
     "description": "",
     "pname": "vimplugin-atlas.nvim",
-    "version": "0.9.2"
+    "version": "0.9.4"
   },
   "legacyPackages.x86_64-linux.vimPlugins.ats-vim": {
     "description": "",
@@ -548182,7 +548247,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.blink-cmp-npm-nvim": {
     "description": "",
     "pname": "vimplugin-blink-cmp-npm.nvim",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "legacyPackages.x86_64-linux.vimPlugins.blink-cmp-spell": {
     "description": "",
@@ -548477,7 +548542,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.cmake-tools-nvim": {
     "description": "",
     "pname": "vimplugin-cmake-tools.nvim",
-    "version": "0-unstable-2026-12-10"
+    "version": "0-unstable-2026-12-22"
   },
   "legacyPackages.x86_64-linux.vimPlugins.cmd-parser-nvim": {
     "description": "",
@@ -548872,7 +548937,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.coc-nvim": {
     "description": "",
     "pname": "vimplugin-coc.nvim",
-    "version": "0.0.82-unstable-2026-12-17"
+    "version": "0.0.82-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.vimPlugins.coc-pairs": {
     "description": "Basic auto pairs extension for coc.nvim",
@@ -549797,7 +549862,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.dropbar-nvim": {
     "description": "",
     "pname": "vimplugin-dropbar.nvim",
-    "version": "14.3.0"
+    "version": "14.3.1"
   },
   "legacyPackages.x86_64-linux.vimPlugins.duck-nvim": {
     "description": "",
@@ -549817,7 +549882,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.easy-dotnet-nvim": {
     "description": "",
     "pname": "vimplugin-easy-dotnet.nvim",
-    "version": "0-unstable-2026-12-20"
+    "version": "0-unstable-2026-12-21"
   },
   "legacyPackages.x86_64-linux.vimPlugins.easygit": {
     "description": "",
@@ -550712,7 +550777,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.hlchunk-nvim": {
     "description": "",
     "pname": "vimplugin-hlchunk.nvim",
-    "version": "1.3.0-unstable-2026-12-21"
+    "version": "1.3.0-unstable-2026-12-24"
   },
   "legacyPackages.x86_64-linux.vimPlugins.hlint-refactor": {
     "description": "",
@@ -550902,7 +550967,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.intellij-lsp-nvim": {
     "description": "",
     "pname": "vimplugin-intellij-lsp.nvim",
-    "version": "0-unstable-2026-12-18"
+    "version": "0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.vimPlugins.intellitab-nvim": {
     "description": "",
@@ -551167,12 +551232,12 @@
   "legacyPackages.x86_64-linux.vimPlugins.lazy-nvim": {
     "description": "",
     "pname": "vimplugin-lazy.nvim",
-    "version": "11.17.5"
+    "version": "11.17.6"
   },
   "legacyPackages.x86_64-linux.vimPlugins.lazydev-nvim": {
     "description": "",
     "pname": "vimplugin-lazydev.nvim",
-    "version": "1.10.0-unstable-2026-03-14"
+    "version": "1.11.0"
   },
   "legacyPackages.x86_64-linux.vimPlugins.lazydocker-nvim": {
     "description": "",
@@ -551572,7 +551637,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.markdown-nvim": {
     "description": "",
     "pname": "vimplugin-markdown.nvim",
-    "version": "0-unstable-2026-11-19"
+    "version": "0-unstable-2026-12-22"
   },
   "legacyPackages.x86_64-linux.vimPlugins.markdown-preview-nvim": {
     "description": "",
@@ -552182,7 +552247,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.neoconf-nvim": {
     "description": "",
     "pname": "vimplugin-neoconf.nvim",
-    "version": "1.4.0-unstable-2026-12-15"
+    "version": "1.4.0-unstable-2026-12-24"
   },
   "legacyPackages.x86_64-linux.vimPlugins.neocord": {
     "description": "",
@@ -552212,7 +552277,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.neogit": {
     "description": "",
     "pname": "vimplugin-neogit",
-    "version": "3.0.0-unstable-2026-12-14"
+    "version": "3.0.0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.vimPlugins.neoinclude": {
     "description": "",
@@ -552677,12 +552742,12 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvchad": {
     "description": "",
     "pname": "vimplugin-nvchad",
-    "version": "2.5-unstable-2026-10-24"
+    "version": "2.5-unstable-2026-12-24"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvchad-ui": {
     "description": "",
     "pname": "vimplugin-nvchad-ui",
-    "version": "0-unstable-2026-11-11"
+    "version": "0-unstable-2026-12-24"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvcode-color-schemes-vim": {
     "description": "",
@@ -553247,12 +553312,12 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter": {
     "description": "",
     "pname": "vimplugin-nvim-treesitter",
-    "version": "0.10.0-unstable-2026-12-19"
+    "version": "0.10.0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-context": {
     "description": "",
     "pname": "vimplugin-nvim-treesitter-context",
-    "version": "1.0.0-unstable-2026-12-16"
+    "version": "1.0.0-unstable-2026-12-22"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-endwise": {
     "description": "",
@@ -553412,7 +553477,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.comment": {
     "description": "Tree-sitter grammar for comment",
     "pname": "vimplugin-nvim-treesitter-grammar-comment",
-    "version": "0.0.0+rev=66272d2"
+    "version": "0.0.0+rev=8694b20"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.commonlisp": {
     "description": "Tree-sitter grammar for commonlisp",
@@ -553547,7 +553612,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.elixir": {
     "description": "Tree-sitter grammar for elixir",
     "pname": "vimplugin-nvim-treesitter-grammar-elixir",
-    "version": "0.0.0+rev=2dbaf8f"
+    "version": "0.0.0+rev=8361af6"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.elm": {
     "description": "Tree-sitter grammar for elm",
@@ -553702,7 +553767,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.glimmer_typescript": {
     "description": "Tree-sitter grammar for glimmer_typescript",
     "pname": "vimplugin-nvim-treesitter-grammar-glimmer_typescript",
-    "version": "0.0.0+rev=d4485f6"
+    "version": "0.0.0+rev=v0.3.1"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.glsl": {
     "description": "Tree-sitter grammar for glsl",
@@ -553762,7 +553827,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.graphql": {
     "description": "Tree-sitter grammar for graphql",
     "pname": "vimplugin-nvim-treesitter-grammar-graphql",
-    "version": "0.0.0+rev=5e66e96"
+    "version": "0.0.0+rev=b1d368c"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.gren": {
     "description": "Tree-sitter grammar for gren",
@@ -553952,7 +554017,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.julia": {
     "description": "Tree-sitter grammar for julia",
     "pname": "vimplugin-nvim-treesitter-grammar-julia",
-    "version": "0.0.0+rev=9b92fdd"
+    "version": "0.0.0+rev=31529b0"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.just": {
     "description": "Tree-sitter grammar for just",
@@ -554008,6 +554073,11 @@
     "description": "Tree-sitter grammar for latex",
     "pname": "vimplugin-nvim-treesitter-grammar-latex",
     "version": "0.0.0+rev=1d82222"
+  },
+  "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.lean": {
+    "description": "Tree-sitter grammar for lean",
+    "pname": "vimplugin-nvim-treesitter-grammar-lean",
+    "version": "0.0.0+rev=06f4927"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.ledger": {
     "description": "Tree-sitter grammar for ledger",
@@ -554102,7 +554172,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.mlir": {
     "description": "Tree-sitter grammar for mlir",
     "pname": "vimplugin-nvim-treesitter-grammar-mlir",
-    "version": "0.0.0+rev=79ca0a3"
+    "version": "0.0.0+rev=883387b"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.nasm": {
     "description": "Tree-sitter grammar for nasm",
@@ -554232,7 +554302,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.pod": {
     "description": "Tree-sitter grammar for pod",
     "pname": "vimplugin-nvim-treesitter-grammar-pod",
-    "version": "0.0.0+rev=ffbd7f3"
+    "version": "0.0.0+rev=554dfca"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.poe_filter": {
     "description": "Tree-sitter grammar for poe_filter",
@@ -554457,7 +554527,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.scss": {
     "description": "Tree-sitter grammar for scss",
     "pname": "vimplugin-nvim-treesitter-grammar-scss",
-    "version": "0.0.0+rev=c478c68"
+    "version": "0.0.0+rev=db0072f"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.sflog": {
     "description": "Tree-sitter grammar for sflog",
@@ -554602,7 +554672,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.systemverilog": {
     "description": "Tree-sitter grammar for systemverilog",
     "pname": "vimplugin-nvim-treesitter-grammar-systemverilog",
-    "version": "0.0.0+rev=2cb57bd"
+    "version": "0.0.0+rev=b9b112a"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.t32": {
     "description": "Tree-sitter grammar for t32",
@@ -554632,7 +554702,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.templ": {
     "description": "Tree-sitter grammar for templ",
     "pname": "vimplugin-nvim-treesitter-grammar-templ",
-    "version": "0.0.0+rev=2121fb0"
+    "version": "0.0.0+rev=14b3c84"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.tera": {
     "description": "Tree-sitter grammar for tera",
@@ -554727,7 +554797,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.unison": {
     "description": "Tree-sitter grammar for unison",
     "pname": "vimplugin-nvim-treesitter-grammar-unison",
-    "version": "0.0.0+rev=bd38522"
+    "version": "0.0.0+rev=b083754"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.usd": {
     "description": "Tree-sitter grammar for usd",
@@ -554767,7 +554837,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.vim": {
     "description": "Tree-sitter grammar for vim",
     "pname": "vimplugin-nvim-treesitter-grammar-vim",
-    "version": "0.0.0+rev=039c8d0"
+    "version": "0.0.0+rev=70521bc"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-parsers.vimdoc": {
     "description": "Tree-sitter grammar for vimdoc",
@@ -554862,7 +554932,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-treesitter-textobjects": {
     "description": "",
     "pname": "vimplugin-nvim-treesitter-textobjects",
-    "version": "0-unstable-2026-09-03"
+    "version": "0-unstable-2026-12-22"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-trevJ-lua": {
     "description": "",
@@ -554872,7 +554942,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.nvim-ts-autotag": {
     "description": "",
     "pname": "vimplugin-nvim-ts-autotag",
-    "version": "0-unstable-2026-12-13"
+    "version": "0-unstable-2026-12-24"
   },
   "legacyPackages.x86_64-linux.vimPlugins.nvim-ts-context-commentstring": {
     "description": "",
@@ -555122,7 +555192,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.outline-nvim": {
     "description": "",
     "pname": "vimplugin-outline.nvim",
-    "version": "1.2.0-unstable-2026-11-19"
+    "version": "1.2.0-unstable-2026-12-21"
   },
   "legacyPackages.x86_64-linux.vimPlugins.overseer-nvim": {
     "description": "",
@@ -555532,7 +555602,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.refactoring-nvim": {
     "description": "",
     "pname": "vimplugin-refactoring.nvim",
-    "version": "0-unstable-2026-11-28"
+    "version": "0-unstable-2026-12-21"
   },
   "legacyPackages.x86_64-linux.vimPlugins.refjump-nvim": {
     "description": "",
@@ -555817,7 +555887,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.sidekick-nvim": {
     "description": "",
     "pname": "vimplugin-sidekick.nvim",
-    "version": "2.3.0-unstable-2026-12-13"
+    "version": "2.3.0-unstable-2026-12-21"
   },
   "legacyPackages.x86_64-linux.vimPlugins.sideways-vim": {
     "description": "",
@@ -556487,7 +556557,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.telescope_hoogle": {
     "description": "",
     "pname": "vimplugin-telescope_hoogle",
-    "version": "0-unstable-2026-09-01"
+    "version": "0-unstable-2026-12-21"
   },
   "legacyPackages.x86_64-linux.vimPlugins.templ-vim": {
     "description": "",
@@ -556837,7 +556907,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.typst-preview-nvim": {
     "description": "",
     "pname": "vimplugin-typst-preview.nvim",
-    "version": "1.6.0"
+    "version": "1.6.1"
   },
   "legacyPackages.x86_64-linux.vimPlugins.typst-vim": {
     "description": "",
@@ -556967,7 +557037,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.vifm-vim": {
     "description": "",
     "pname": "vimplugin-vifm.vim",
-    "version": "0.14-unstable-2026-12-12"
+    "version": "0.14-unstable-2026-12-21"
   },
   "legacyPackages.x86_64-linux.vimPlugins.vim-CtrlXA": {
     "description": "",
@@ -558962,7 +559032,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.vim-test": {
     "description": "",
     "pname": "vimplugin-vim-test",
-    "version": "3.10.0"
+    "version": "3.11.0"
   },
   "legacyPackages.x86_64-linux.vimPlugins.vim-textobj-comment": {
     "description": "",
@@ -559542,7 +559612,7 @@
   "legacyPackages.x86_64-linux.vimPlugins.y9nika-nvim": {
     "description": "",
     "pname": "vimplugin-y9nika.nvim",
-    "version": "0-unstable-2026-12-18"
+    "version": "0-unstable-2026-12-24"
   },
   "legacyPackages.x86_64-linux.vimPlugins.yaml-companion-nvim": {
     "description": "",
@@ -559937,7 +560007,7 @@
   "legacyPackages.x86_64-linux.visual-paradigm-ce": {
     "description": "All-in-one UML CASE tool for software development",
     "pname": "visual-paradigm-ce",
-    "version": "18.1.20261211"
+    "version": "18.1.20261214"
   },
   "legacyPackages.x86_64-linux.visualvm": {
     "description": "Visual interface for viewing information about Java applications",
@@ -560532,7 +560602,7 @@
   "legacyPackages.x86_64-linux.vscode": {
     "description": "Code editor developed by Microsoft",
     "pname": "vscode",
-    "version": "1.151.0"
+    "version": "1.151.1"
   },
   "legacyPackages.x86_64-linux.vscode-css-languageserver": {
     "description": "CSS language server",
@@ -560672,7 +560742,7 @@
   "legacyPackages.x86_64-linux.vscode-extensions.anthropic.claude-code": {
     "description": "Harness the power of Claude Code without leaving your IDE",
     "pname": "vscode-extension-anthropic-claude-code",
-    "version": "2.1.357"
+    "version": "2.1.358"
   },
   "legacyPackages.x86_64-linux.vscode-extensions.antyos.openscad": {
     "description": "OpenSCAD highlighting, snippets, and more for VSCode",
@@ -562627,7 +562697,7 @@
   "legacyPackages.x86_64-linux.vscode-extensions.streetsidesoftware.code-spell-checker-french": {
     "description": "French dictionary extension for VS Code",
     "pname": "vscode-extension-streetsidesoftware-code-spell-checker-french",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   "legacyPackages.x86_64-linux.vscode-extensions.streetsidesoftware.code-spell-checker-german": {
     "description": "German dictionary extension for VS Code",
@@ -563092,7 +563162,7 @@
   "legacyPackages.x86_64-linux.vscode-fhs": {
     "description": "Wrapped variant of vscode which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications",
     "pname": "code",
-    "version": "1.151.0"
+    "version": "1.151.1"
   },
   "legacyPackages.x86_64-linux.vscode-html-languageserver": {
     "description": "HTML language server",
@@ -563127,7 +563197,7 @@
   "legacyPackages.x86_64-linux.vscode-with-extensions": {
     "description": "Code editor developed by Microsoft",
     "pname": "vscode-with-extensions",
-    "version": "1.151.0"
+    "version": "1.151.1"
   },
   "legacyPackages.x86_64-linux.vscodium": {
     "description": "Open source source code editor developed by Microsoft for Windows, Linux and macOS (VS Code without MS branding/telemetry/licensing) ",
@@ -563932,12 +564002,12 @@
   "legacyPackages.x86_64-linux.wasmtime_36": {
     "description": "Standalone JIT-style runtime for WebAssembly, using Cranelift",
     "pname": "wasmtime",
-    "version": "36.0.23"
+    "version": "36.0.25"
   },
   "legacyPackages.x86_64-linux.wasmtime_48": {
     "description": "Standalone JIT-style runtime for WebAssembly, using Cranelift",
     "pname": "wasmtime",
-    "version": "48.0.11"
+    "version": "48.0.12"
   },
   "legacyPackages.x86_64-linux.wast-refmt": {
     "description": "WAST Reformatter",
@@ -564397,7 +564467,7 @@
   "legacyPackages.x86_64-linux.wdt": {
     "description": "Warp speed Data Transfer",
     "pname": "wdt",
-    "version": "1.27.1612021-unstable-2026-11-12"
+    "version": "1.27.1612021-unstable-2026-12-16"
   },
   "legacyPackages.x86_64-linux.wealthfolio": {
     "description": "Beautiful Private and Secure Desktop Investment Tracking Application",
@@ -564512,7 +564582,7 @@
   "legacyPackages.x86_64-linux.webdav": {
     "description": "Simple WebDAV server",
     "pname": "webdav",
-    "version": "5.18.0"
+    "version": "6.0.0"
   },
   "legacyPackages.x86_64-linux.webdav-server-rs": {
     "description": "Implementation of WebDAV server in Rust",
@@ -565132,7 +565202,7 @@
   "legacyPackages.x86_64-linux.whistle": {
     "description": "HTTP, HTTP2, HTTPS, Websocket debugging proxy",
     "pname": "whistle",
-    "version": "2.10.14"
+    "version": "2.10.16"
   },
   "legacyPackages.x86_64-linux.whitebophir": {
     "description": "Online collaborative whiteboard that is simple, free, easy to use and to deploy",
@@ -565897,7 +565967,7 @@
   "legacyPackages.x86_64-linux.witr": {
     "description": "Command-line tool to find out why processes are running",
     "pname": "witr",
-    "version": "0.4.0"
+    "version": "0.5.0"
   },
   "legacyPackages.x86_64-linux.witx-codegen": {
     "description": "WITX code and documentation generator for AssemblyScript, Zig, Rust and more",
@@ -567224,6 +567294,11 @@
     "pname": "wxsvg",
     "version": "1.5.25"
   },
+  "legacyPackages.x86_64-linux.wxwidgets-prusa3d": {
+    "description": "Cross-Platform C++ GUI Library with Prusa patches",
+    "pname": "wxwidgets",
+    "version": "3.1.4-unstable-2022-02-11"
+  },
   "legacyPackages.x86_64-linux.wxwidgets_3_1": {
     "description": "Cross-Platform C++ GUI Library",
     "pname": "wxwidgets",
@@ -568152,7 +568227,7 @@
   "legacyPackages.x86_64-linux.xenia-canary": {
     "description": "Xbox 360 Emulator Research Project",
     "pname": "xenia-canary",
-    "version": "0-unstable-2026-12-06"
+    "version": "0-unstable-2026-12-23"
   },
   "legacyPackages.x86_64-linux.xenity": {
     "description": "Drop-in replacement for Zenity 3.44 (GTK3)",
@@ -569652,7 +569727,7 @@
   "legacyPackages.x86_64-linux.xlsx2csv": {
     "description": "Convert xlsx to csv",
     "pname": "xlsx2csv",
-    "version": "0.8.7"
+    "version": "0.8.8"
   },
   "legacyPackages.x86_64-linux.xlsxsql": {
     "description": "CLI tool that executes SQL queries on various files including xlsx files and outputs the results to various files",
@@ -570307,7 +570382,7 @@
   "legacyPackages.x86_64-linux.xreader": {
     "description": "Document viewer capable of displaying multiple and single page document formats like PDF and Postscript",
     "pname": "xreader",
-    "version": "4.8.0"
+    "version": "4.8.1"
   },
   "legacyPackages.x86_64-linux.xrectsel": {
     "description": "Print the geometry of a rectangular screen region",
@@ -570532,7 +570607,7 @@
   "legacyPackages.x86_64-linux.xsystem35-sdl2": {
     "description": "Implementation of AliceSoft's System 3.x game engine",
     "pname": "xsystem35-sdl2",
-    "version": "2.20.0"
+    "version": "2.21.0"
   },
   "legacyPackages.x86_64-linux.xsystem4": {
     "description": "Implementation of AliceSoft's System 4 game engine",
@@ -571197,7 +571272,7 @@
   "legacyPackages.x86_64-linux.yashiki": {
     "description": "macOS tiling window manager",
     "pname": "yashiki",
-    "version": "0.15.2"
+    "version": "0.16.0"
   },
   "legacyPackages.x86_64-linux.yasm": {
     "description": "Complete rewrite of the NASM assembler",
@@ -572697,12 +572772,12 @@
   "legacyPackages.x86_64-linux.zenith": {
     "description": "Sort of like top or htop but with zoom-able charts, network, and disk usage",
     "pname": "zenith",
-    "version": "0.15.1"
+    "version": "0.15.2"
   },
   "legacyPackages.x86_64-linux.zenith-nvidia": {
     "description": "Sort of like top or htop but with zoom-able charts, network, and disk usage, and NVIDIA GPU usage",
     "pname": "zenith",
-    "version": "0.15.1"
+    "version": "0.15.2"
   },
   "legacyPackages.x86_64-linux.zenity": {
     "description": "Tool to display dialogs from the commandline and shell scripts",
@@ -572727,7 +572802,7 @@
   "legacyPackages.x86_64-linux.zennotes-desktop": {
     "description": "Keyboard-first local Markdown notes with Vim motions, diagrams, and MCP integration",
     "pname": "zennotes-desktop",
-    "version": "2.88.0"
+    "version": "2.102.1"
   },
   "legacyPackages.x86_64-linux.zeno": {
     "description": "State-of-the-art web crawler",
